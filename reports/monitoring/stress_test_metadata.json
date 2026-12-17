@@ -1,0 +1,36 @@
+{
+  "random_state": 42,
+  "preserved_columns": [
+    "row_id",
+    "class",
+    "class_label",
+    "sex"
+  ],
+  "shuffled_columns": [
+    "checking_status",
+    "duration",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "model_path": "./models/catboost_full.cbm",
+  "model_was_refit": false,
+  "current_csv_modified": false,
+  "seed_was_not_retuned": true,
+  "description": "Каждый входной признак CatBoost Full перемешан отдельно от остальных и от метки. Это искусственное повреждение связи признаков с целью, а не реалистичный прогноз поведения клиентов."
+}

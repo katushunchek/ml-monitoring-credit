@@ -1,0 +1,34 @@
+{
+  "model": "catboost_full",
+  "scenario": "stress_test",
+  "positive_class": 1,
+  "threshold": 0.5,
+  "random_state": 42,
+  "source": "shuffled_model_features_of_current",
+  "meaning": "Каждый входной признак CatBoost Full перемешан отдельно от остальных и от метки. Это искусственное повреждение связи признаков с целью, а не реалистичный прогноз поведения клиентов.",
+  "n": 200,
+  "accuracy": 0.635,
+  "precision": 0.25925926,
+  "recall": 0.11666667,
+  "f1": 0.16091954,
+  "roc_auc": 0.50904762,
+  "log_loss": 0.71206468,
+  "tn": 120,
+  "fp": 20,
+  "fn": 53,
+  "tp": 7,
+  "confusion_matrix": [
+    [
+      120,
+      20
+    ],
+    [
+      53,
+      7
+    ]
+  ],
+  "n_predicted_positive": 27,
+  "bad_share": 0.3,
+  "alert_threshold": 0.45,
+  "f1_below_alert_threshold": true
+}

@@ -1,0 +1,69 @@
+# HELP ml_model_f1 F1 класса bad текущей порции CatBoost Full
+# TYPE ml_model_f1 gauge
+ml_model_f1{model="catboost_full"} 0.16091954
+# HELP ml_model_reference_f1 Эталонный F1 CatBoost Full на Reference
+# TYPE ml_model_reference_f1 gauge
+ml_model_reference_f1{model="catboost_full"} 0.5
+# HELP ml_model_accuracy Accuracy текущей порции
+# TYPE ml_model_accuracy gauge
+ml_model_accuracy{model="catboost_full"} 0.635
+# HELP ml_model_precision Precision класса bad
+# TYPE ml_model_precision gauge
+ml_model_precision{model="catboost_full"} 0.25925926
+# HELP ml_model_recall Recall класса bad
+# TYPE ml_model_recall gauge
+ml_model_recall{model="catboost_full"} 0.11666667
+# HELP ml_model_roc_auc ROC-AUC текущей порции
+# TYPE ml_model_roc_auc gauge
+ml_model_roc_auc{model="catboost_full"} 0.50904762
+# HELP ml_model_log_loss Log loss текущей порции
+# TYPE ml_model_log_loss gauge
+ml_model_log_loss{model="catboost_full"} 0.71206468
+# HELP ml_model_f1_threshold Порог алерта: эталонный F1, умноженный на 0.9
+# TYPE ml_model_f1_threshold gauge
+ml_model_f1_threshold{model="catboost_full"} 0.45
+# HELP ml_feature_drift_share Доля входных признаков с дрифтом по Evidently
+# TYPE ml_feature_drift_share gauge
+ml_feature_drift_share{model="catboost_full"} NaN
+# HELP ml_feature_drift_count Число входных признаков с дрифтом по Evidently
+# TYPE ml_feature_drift_count gauge
+ml_feature_drift_count{model="catboost_full"} NaN
+# HELP ml_dataset_drift 1, если Evidently обнаружил dataset drift
+# TYPE ml_dataset_drift gauge
+ml_dataset_drift{model="catboost_full"} NaN
+# HELP ml_age_drift 1, если Evidently обнаружил дрифт age
+# TYPE ml_age_drift gauge
+ml_age_drift{model="catboost_full"} NaN
+# HELP ml_target_drift 1, если Evidently обнаружил дрифт целевой переменной
+# TYPE ml_target_drift gauge
+ml_target_drift{model="catboost_full"} NaN
+# HELP ml_prediction_drift 1, если Evidently обнаружил дрифт вероятности bad
+# TYPE ml_prediction_drift gauge
+ml_prediction_drift{model="catboost_full"} NaN
+# HELP ml_fairness_demographic_parity_difference Модуль разности selection rate female и male
+# TYPE ml_fairness_demographic_parity_difference gauge
+ml_fairness_demographic_parity_difference{model="catboost_full"} NaN
+# HELP ml_fairness_equal_opportunity_difference Модуль разности TPR female и male
+# TYPE ml_fairness_equal_opportunity_difference gauge
+ml_fairness_equal_opportunity_difference{model="catboost_full"} NaN
+# HELP ml_fairness_equalized_odds_difference Большая из разностей TPR и FPR
+# TYPE ml_fairness_equalized_odds_difference gauge
+ml_fairness_equalized_odds_difference{model="catboost_full"} NaN
+# HELP ml_batch_size Число строк текущей порции
+# TYPE ml_batch_size gauge
+ml_batch_size{model="catboost_full"} 200.0
+# HELP ml_batch_bad_share Доля фактического класса bad в порции
+# TYPE ml_batch_bad_share gauge
+ml_batch_bad_share{model="catboost_full"} 0.3
+# HELP ml_batch_processed_timestamp_seconds Unix-время обновления текущей порции
+# TYPE ml_batch_processed_timestamp_seconds gauge
+ml_batch_processed_timestamp_seconds{model="catboost_full"} 1.797168303042012e+09
+# HELP ml_current_scenario 1 у активного сценария из фиксированного списка
+# TYPE ml_current_scenario gauge
+ml_current_scenario{model="catboost_full",scenario="reference"} 0.0
+ml_current_scenario{model="catboost_full",scenario="control"} 0.0
+ml_current_scenario{model="catboost_full",scenario="age_drift"} 0.0
+ml_current_scenario{model="catboost_full",scenario="control_matched"} 0.0
+ml_current_scenario{model="catboost_full",scenario="target_drift"} 0.0
+ml_current_scenario{model="catboost_full",scenario="combined_drift"} 0.0
+ml_current_scenario{model="catboost_full",scenario="stress_test"} 1.0

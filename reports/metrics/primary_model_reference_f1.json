@@ -1,0 +1,9 @@
+{
+  "model": "catboost_full",
+  "split": "reference",
+  "positive_class": "bad",
+  "positive_class_code": 1,
+  "threshold": 0.5,
+  "f1": 0.5,
+  "role": "Эталонный F1 основной модели мониторинга"
+}

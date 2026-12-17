@@ -1,0 +1,11 @@
+﻿comparison,role,feature,method,drift_score,threshold,drift_detected,score_kind,test_status,data_type
+reference_vs_control,primary,prediction_probability,K-S p_value,0.5452713464323318,0.05,False,p_value,SUCCESS,numerical
+reference_vs_control,primary,prediction_class,Z-test p_value,0.3173105078629139,0.05,False,p_value,SUCCESS,categorical
+reference_vs_age_drift,primary,prediction_probability,K-S p_value,0.7125821300149116,0.05,False,p_value,SUCCESS,numerical
+reference_vs_age_drift,primary,prediction_class,Z-test p_value,0.5260197331163812,0.05,False,p_value,SUCCESS,categorical
+reference_vs_control_matched,primary,prediction_probability,K-S p_value,0.7783973524742297,0.05,False,p_value,SUCCESS,numerical
+reference_vs_control_matched,primary,prediction_class,Z-test p_value,1.0,0.05,False,p_value,SUCCESS,categorical
+reference_vs_target_drift,primary,prediction_probability,K-S p_value,0.03219931617728194,0.05,True,p_value,FAIL,numerical
+reference_vs_target_drift,primary,prediction_class,Z-test p_value,0.010815274920586537,0.05,True,p_value,FAIL,categorical
+reference_vs_combined_drift,primary,prediction_probability,K-S p_value,0.040634043025040374,0.05,True,p_value,FAIL,numerical
+reference_vs_combined_drift,primary,prediction_class,Z-test p_value,0.029249571369579952,0.05,True,p_value,FAIL,categorical

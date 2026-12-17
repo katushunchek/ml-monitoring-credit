@@ -1,0 +1,24 @@
+﻿feature,role,storage_type,n_missing,n_unique,description,observed_levels
+checking_status,categorical_feature,object,0,4,"Состояние расчётного счёта. Категории кодируют отрицательный баланс, небольшой положительный остаток, остаток от 200 денежных единиц и выше либо отсутствие расчётного счёта.",no checking: 394; <0: 274; 0<=X<200: 269; >=200: 63
+duration,numeric_feature,int64,0,33,Запрошенный срок кредита в месяцах.,
+credit_history,categorical_feature,object,0,5,"Кредитная история: отсутствие кредитов или полностью погашенные кредиты, погашенные кредиты в этом банке, действующие кредиты без просрочки, прошлые задержки и критические счета либо кредиты в других организациях.",existing paid: 530; critical/other existing credit: 293; delayed previously: 88; all paid: 49; no credits/all paid: 40
+purpose,categorical_feature,object,0,10,Заявленная цель кредита.,radio/tv: 280; new car: 234; furniture/equipment: 181; used car: 103; business: 97; education: 50; repairs: 22; domestic appliance: 12; other: 12; retraining: 9
+credit_amount,numeric_feature,int64,0,921,Сумма кредита. В документации исходного исследования единица измерения — немецкая марка; в самом столбце код валюты не хранится.,
+savings_status,categorical_feature,object,0,5,Сбережения или ценные бумаги либо отсутствие сведений о них.,<100: 603; no known savings: 183; 100<=X<500: 103; 500<=X<1000: 63; >=1000: 48
+employment,categorical_feature,object,0,5,"Продолжительность текущей занятости, включая категорию безработных.",1<=X<4: 339; >=7: 253; 4<=X<7: 174; <1: 172; unemployed: 62
+installment_commitment,numeric_feature,int64,0,4,Размер платежа относительно располагаемого дохода. В исходной кодировке это компактная целочисленная шкала.,4: 476; 2: 231; 3: 157; 1: 136
+personal_status,categorical_feature,object,0,4,Совмещённая кодировка пола и семейного положения. Столбец сохраняется без изменений. Признак sex извлекается из него отдельным явным словарём.,male single: 548; female div/dep/mar: 310; male mar/wid: 92; male div/sep: 50
+other_parties,categorical_feature,object,0,3,"Другой участник договора: нет, созаёмщик или поручитель.",none: 907; guarantor: 52; co applicant: 41
+residence_since,numeric_feature,int64,0,4,Как давно клиент живёт по текущему адресу. Компактный порядковый код.,4: 413; 2: 308; 3: 149; 1: 130
+property_magnitude,categorical_feature,object,0,4,"Наиболее существенное известное имущество: недвижимость, страхование жизни, автомобиль или отсутствие сведений об имуществе.",car: 332; real estate: 282; life insurance: 232; no known property: 154
+age,numeric_feature,int64,0,53,Возраст клиента в полных годах.,
+other_payment_plans,categorical_feature,object,0,3,"Другие рассрочки: банк, магазин или их отсутствие.",none: 814; bank: 139; stores: 47
+housing,categorical_feature,object,0,3,"Жильё: собственность, аренда или бесплатное проживание.",own: 713; rent: 179; for free: 108
+existing_credits,numeric_feature,int64,0,4,Число действующих кредитов клиента в этом банке.,1: 633; 2: 333; 3: 28; 4: 6
+job,categorical_feature,object,0,4,Квалификация и тип занятости: от отсутствия работы и неквалифицированного труда до квалифицированной работы и управления.,skilled: 630; unskilled resident: 200; high qualif/self emp/mgmt: 148; unemp/unskilled non res: 22
+num_dependents,numeric_feature,int64,0,2,"Число лиц, которых клиент содержит.",1: 845; 2: 155
+own_telephone,categorical_feature,object,0,2,Зарегистрирован ли телефон на имя клиента. Признак относится к практике сбора данных начала 1990-х годов.,none: 596; yes: 404
+foreign_worker,categorical_feature,object,0,2,"Отметка, является ли клиент иностранным работником.",yes: 963; no: 37
+class,target,object,0,2,Целевая переменная кредитного риска. В исходном файле метки good и bad. После подготовки good = 0 и bad = 1. Положительный класс для будущего F1 — bad.,good: 700; bad: 300
+class_label,trace_label,object,0,2,"Исходная текстовая метка класса. Сохранена рядом с числовым кодом, чтобы преобразование цели можно было проверить построчно.",good: 700; bad: 300
+sex,derived_for_fairness_audit,object,0,2,"Пол, извлечённый из personal_status для будущего fairness-аудита. Не заменяет исходный столбец. Неизвестная категория останавливает подготовку.",male: 690; female: 310

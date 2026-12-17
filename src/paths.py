@@ -1,0 +1,32 @@
+"""Пути проекта. Корень определяется по расположению этого файла."""
+
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+RAW_CSV = PROJECT_ROOT / "data" / "raw" / "credit_g.csv"
+RAW_SOURCE_JSON = PROJECT_ROOT / "data" / "raw" / "credit_g_source.json"
+OPENML_CACHE = PROJECT_ROOT / "data" / "raw" / ".openml_cache"
+PROCESSED_CSV = PROJECT_ROOT / "data" / "processed" / "credit_g_processed.csv"
+REPORTS_EDA = PROJECT_ROOT / "reports" / "eda"
+REPORTS_METRICS = PROJECT_ROOT / "reports" / "metrics"
+REPORTS_DRIFT = PROJECT_ROOT / "reports" / "drift"
+EVIDENTLY_DIR = REPORTS_DRIFT / "evidently"
+EVIDENTLY_REPORT = PROJECT_ROOT / "docs" / "04_evidently_monitoring.md"
+REPORTS_FAIRNESS = PROJECT_ROOT / "reports" / "fairness"
+FAIRNESS_REPORT = PROJECT_ROOT / "docs" / "05_fairness_monitoring.md"
+PROMETHEUS_REPORT = PROJECT_ROOT / "docs" / "06_prometheus_monitoring.md"
+REPORTS_MONITORING = PROJECT_ROOT / "reports" / "monitoring"
+MONITORING_DIR = PROJECT_ROOT / "monitoring"
+SCENARIO_STATE_PATH = MONITORING_DIR / "scenario_state.json"
+FIGURES_DIR = PROJECT_ROOT / "presentation" / "figures"
+DATASET_REPORT = PROJECT_ROOT / "docs" / "01_dataset_analysis.md"
+TRAINING_REPORT = PROJECT_ROOT / "docs" / "02_model_training.md"
+DRIFT_REPORT = PROJECT_ROOT / "docs" / "03_drift_simulation.md"
+DRIFT_DIR = PROJECT_ROOT / "data" / "drift"
+STRESS_CSV = DRIFT_DIR / "stress_test.csv"
+TRAIN_CSV = PROJECT_ROOT / "data" / "splits" / "train.csv"
+REFERENCE_CSV = PROJECT_ROOT / "data" / "splits" / "reference.csv"
+CURRENT_CSV = PROJECT_ROOT / "data" / "splits" / "current.csv"
+MODEL_FULL_PATH = PROJECT_ROOT / "models" / "catboost_full.cbm"
+MODEL_REDUCED_PATH = PROJECT_ROOT / "models" / "catboost_reduced.cbm"

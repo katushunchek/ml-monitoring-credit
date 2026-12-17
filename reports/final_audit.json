@@ -1,0 +1,126 @@
+{
+  "audited_at": "2026-12-13T16:45:00+03:00",
+  "models_retrained": false,
+  "thresholds_changed": false,
+  "saved_results_changed": false,
+  "requirements": [
+    {
+      "id": "openml",
+      "requirement": "German Credit Dataset через fetch_openml",
+      "status": "pass",
+      "implementation": ["src/download_data.py"],
+      "evidence": ["data/raw/credit_g.csv", "data/raw/credit_g_source.json"]
+    },
+    {
+      "id": "catboost",
+      "requirement": "Обучение CatBoost",
+      "status": "pass",
+      "implementation": ["src/train.py", "models/catboost_full.cbm", "models/catboost_reduced.cbm"],
+      "evidence": ["reports/metrics/model_comparison.csv", "reports/metrics/best_params_full.json", "reports/metrics/best_params_reduced.json", "reports/metrics/primary_model_reference_f1.json"]
+    },
+    {
+      "id": "age_shift",
+      "requirement": "Сдвиг age на +5 лет",
+      "status": "pass",
+      "implementation": ["src/simulate_drift.py"],
+      "evidence": ["data/drift/age_drift.csv", "data/drift/combined_drift.csv", "reports/drift/scenario_metadata.json"],
+      "check": "Каждый age в age_drift.csv больше соответствующего age в current.csv ровно на 5"
+    },
+    {
+      "id": "target_balance",
+      "requirement": "Изменение распределения целевых классов",
+      "status": "pass",
+      "implementation": ["src/simulate_drift.py"],
+      "evidence": ["data/drift/target_drift.csv", "data/drift/combined_drift.csv", "reports/drift/scenario_summary.csv"],
+      "check": "Доля bad в target_drift равна 0.6 при 100 строках"
+    },
+    {
+      "id": "evidently",
+      "requirement": "Обнаружение дрифта через Evidently",
+      "status": "pass",
+      "implementation": ["src/evidently_monitoring.py"],
+      "evidence": ["reports/drift/evidently/monitoring_summary.csv", "reports/drift/evidently/evidently_feature_drift.csv", "docs/04_evidently_monitoring.md"]
+    },
+    {
+      "id": "fairness",
+      "requirement": "Fairness по sex",
+      "status": "pass",
+      "implementation": ["src/fairness_monitoring.py"],
+      "evidence": ["reports/fairness/fairness_metrics.csv", "reports/fairness/group_metrics.csv", "docs/05_fairness_monitoring.md"]
+    },
+    {
+      "id": "prometheus_f1",
+      "requirement": "Экспорт F1 в Prometheus",
+      "status": "pass",
+      "implementation": ["src/metrics_exporter.py", "monitoring/prometheus.yml", "docker-compose.yml"],
+      "evidence": ["reports/monitoring/exporter_metrics.txt", "reports/monitoring/prometheus_query_results.json", "reports/monitoring/prometheus_targets.json"]
+    },
+    {
+      "id": "alert_firing",
+      "requirement": "Реальное срабатывание алерта",
+      "status": "pass",
+      "implementation": ["monitoring/alert_rules.yml"],
+      "evidence": ["reports/monitoring/alert_inactive_before.json", "reports/monitoring/alert_pending.json", "reports/monitoring/alert_firing.json", "reports/monitoring/alert_recovered.json", "presentation/screenshots/prometheus_alerts_firing.png"],
+      "observed_states": ["inactive", "pending", "firing", "inactive"],
+      "f1_in_firing_annotation": 0.16091954,
+      "threshold": 0.45
+    }
+  ],
+  "consistency": {
+    "checks": 36,
+    "failed": 0,
+    "classification_threshold": 0.5,
+    "alert_threshold": 0.45,
+    "reference_f1": 0.5,
+    "reference_confusion_tn_fp_fn_tp": [128, 12, 36, 24],
+    "split": {"train": [600, 180], "reference": [200, 60], "current": [200, 60]},
+    "splits_disjoint_and_complete": true,
+    "leakage_columns_excluded_from_models": ["class", "class_label", "sex", "row_id"],
+    "stress_f1": 0.16091954,
+    "stress_below_0_45": true,
+    "stress_labels_and_row_id_unchanged": true,
+    "prometheus_f1_matches_reports": true,
+    "markdown_uses_three_decimal_rounding": true
+  },
+  "visuals": {
+    "png_opened": 54,
+    "empty_images": 0,
+    "figure_outer_margin_white": true,
+    "screenshot_note": "На снимке FIRING описание правила показывает шаблон {{ $value }}. Подставленное значение 0.16091954 находится в alert_firing.json."
+  },
+  "tests": {
+    "pytest": "65 passed, 10 warnings in 39.67s",
+    "pytest_warning_source": "evidently и litestar, не код проекта",
+    "pip_check": "No broken requirements found",
+    "retraining": false
+  },
+  "formulation_fixes": [
+    "docs/05_fairness_monitoring.md: разрыв на control_matched больше не назван случайным шумом",
+    "docs/05_fairness_monitoring.md: bootstrap абсолютной разности явно не является проверкой гипотезы о равенстве групп",
+    "notebooks/05_fairness_monitoring.ipynb: те же две оговорки",
+    "docs/04_evidently_monitoring.md: отсутствие FAIL не доказывает идентичность распределений",
+    "notebooks/04_evidently_monitoring.ipynb: p-value определён как вероятность статистики при верной H0, а не как вероятность истинности H0",
+    "docs/02_model_training.md и docs/03_drift_simulation.md: убрано устаревшее утверждение, что fairness ещё не считался",
+    "docs/06_prometheus_monitoring.md: экспортёр назван лабораторной симуляцией, firing не назван уведомлением Alertmanager"
+  ],
+  "warnings": [
+    "10 предупреждений pytest из зависимостей Evidently и Litestar",
+    "Первая запись exporter_metrics.txt успела снять combined_drift; файл обновлён уже на reference. Ранний ml_age_drift=1 сохранён как age_drift_before_reference_scrape",
+    "TargetDriftDetected несколько секунд оставался firing после перехода на control из-за интервала сбора",
+    "ExporterUnavailable на живом экспортёре не зажигался; firing этой формулы проверен promtool",
+    "Скриншот правила показывает шаблон аннотации, а не подставленный F1",
+    "Двадцать тестов признаков без поправки на множественные сравнения",
+    "p-value 0 у purpose — артефакт нулевой ожидаемой частоты",
+    "Dataset drift не обнаружен, и это не доказательство одинаковых распределений",
+    "Рост F1 при доле bad 0.6 не является улучшением модели",
+    "Fairness-разрыв Reduced на 33 женщинах и 14 bad нельзя уверенно назвать шумом"
+  ],
+  "limitations": [
+    "Лабораторная симуляция сохранённых результатов, не онлайн-инференс",
+    "Нет Alertmanager и нет отправки уведомлений",
+    "Порог алерта 10% и for 15s — демонстрационные настройки",
+    "Стресс-тест искусственно рвёт связь признаков с целью",
+    "Исторический датасет из 1000 строк",
+    "Исключение personal_status не гарантирует справедливости"
+  ]
+}

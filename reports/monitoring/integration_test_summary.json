@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-13T16:25:02.154+03:00",
+  "ok": true,
+  "prometheus_ready": "Prometheus Server is Ready.",
+  "target_health": "up",
+  "target_url": "http://host.docker.internal:8000/metrics",
+  "inactive_before_at": "2026-12-13T16:25:02.501+03:00",
+  "inactive_before_state": {
+    "ModelF1Degradation": "inactive",
+    "AgeDriftDetected": "inactive",
+    "TargetDriftDetected": "inactive",
+    "ExporterUnavailable": "inactive"
+  },
+  "threshold": 0.45,
+  "pending_at": "2026-12-13T16:25:08.714+03:00",
+  "firing_at": "2026-12-13T16:25:25.072+03:00",
+  "recovered_at": "2026-12-13T16:25:33.245+03:00",
+  "age_drift_firing_at": "2026-12-13T16:25:59.779+03:00",
+  "target_drift_firing_at": "2026-12-13T16:26:24.173+03:00",
+  "scenario_f1": {
+    "reference": 0.5,
+    "stress_test": 0.16091954,
+    "age_drift": 0.495049504950495,
+    "target_drift": 0.5934065934065934,
+    "control": 0.5192307692307693,
+    "control_matched": 0.5,
+    "combined_drift": 0.5617977528089888
+  },
+  "finished_at": "2026-12-13T16:26:39.173+03:00",
+  "final_scenario": "reference"
+}

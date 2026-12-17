@@ -1,0 +1,74 @@
+{
+  "model": "catboost_full",
+  "selection_metric": "f1",
+  "positive_class": 1,
+  "threshold": 0.5,
+  "cv": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "data": "train"
+  },
+  "tie_break": [
+    "maximum mean F1",
+    "minimum sample standard deviation of F1",
+    "smaller depth",
+    "fewer iterations",
+    "smaller learning_rate"
+  ],
+  "selected": {
+    "depth": 4,
+    "iterations": 300,
+    "learning_rate": 0.05,
+    "mean_f1": 0.47160966,
+    "std_f1": 0.03873029
+  },
+  "fixed_params": {
+    "loss_function": "Logloss",
+    "random_seed": 42,
+    "verbose": false,
+    "allow_writing_files": false,
+    "thread_count": 4,
+    "task_type": "CPU"
+  },
+  "features": [
+    "checking_status",
+    "duration",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "categorical_features": [
+    "checking_status",
+    "credit_history",
+    "purpose",
+    "savings_status",
+    "employment",
+    "personal_status",
+    "other_parties",
+    "property_magnitude",
+    "other_payment_plans",
+    "housing",
+    "job",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "reference_and_current_used_for_tuning": false,
+  "early_stopping": false,
+  "threshold_tuned": false
+}

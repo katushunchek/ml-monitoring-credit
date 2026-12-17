@@ -1,0 +1,16 @@
+{
+  "image": "prom/prometheus:v3.17.0",
+  "repo_digest": "prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+  "buildinfo_raw": "{\"status\":\"success\",\"data\":{\"version\":\"3.17.0\",\"revision\":\"09044a3c117f4690a75518ae0ef591a9c7181939\",\"branch\":\"HEAD\",\"buildUser\":\"root@3af7b7cf674a\",\"buildDate\":\"20261211-08:25:24\",\"goVersion\":\"go1.27.4\"}}",
+  "buildinfo": {
+    "status": "success",
+    "data": {
+      "version": "3.17.0",
+      "revision": "09044a3c117f4690a75518ae0ef591a9c7181939",
+      "branch": "HEAD",
+      "buildUser": "root@3af7b7cf674a",
+      "buildDate": "20261211-08:25:24",
+      "goVersion": "go1.27.4"
+    }
+  }
+}

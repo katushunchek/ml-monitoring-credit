@@ -1,0 +1,9 @@
+﻿comparison,role,n_columns,n_drifted_columns,share_drifted_columns,drift_share,dataset_drift,dataset_test
+reference_vs_control,primary,20,6,0.3,0.5,False,SUCCESS
+reference_vs_age_drift,primary,20,7,0.35,0.5,False,SUCCESS
+reference_vs_control_matched,primary,20,3,0.15,0.5,False,SUCCESS
+reference_vs_target_drift,primary,20,3,0.15,0.5,False,SUCCESS
+reference_vs_combined_drift,primary,20,4,0.2,0.5,False,SUCCESS
+control_vs_age_drift,diagnostic,20,1,0.05,0.5,False,SUCCESS
+control_matched_vs_target_drift,diagnostic,20,1,0.05,0.5,False,SUCCESS
+target_drift_vs_combined_drift,diagnostic,20,1,0.05,0.5,False,SUCCESS

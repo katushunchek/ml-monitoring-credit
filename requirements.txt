@@ -1,0 +1,25 @@
+# Direct dependencies for Python 3.11.
+# Versions were selected as current stable releases on 2026-12-13.
+# The full environment snapshot is requirements-lock.txt.
+#
+# pandas is pinned to 2.3.3, the latest 2.x release. Pandas 3.1.2 installs,
+# but Evidently 0.7.23 still imports pandas.core.dtypes.common.infer_dtype_from_object,
+# which Pandas 3 removed. pip check does not catch that incompatibility.
+#
+# plotly is pinned because Evidently 0.7.23 requires plotly<6, while an
+# unpinned CatBoost dependency would resolve to Plotly 7.x.
+
+pandas==2.3.3
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+catboost==1.2.10
+evidently==0.7.23
+fairlearn==0.15.0
+prometheus-client==0.26.0
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+ipykernel==7.4.0
+pytest==9.2.0
+plotly==5.24.1

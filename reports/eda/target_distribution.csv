@@ -1,0 +1,3 @@
+﻿class,class_label,count,share,is_positive_class
+0,good,700,0.7,False
+1,bad,300,0.3,True

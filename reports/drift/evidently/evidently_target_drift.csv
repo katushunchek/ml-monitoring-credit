@@ -1,0 +1,9 @@
+﻿comparison,role,feature,method,drift_score,threshold,drift_detected,score_kind,test_status,data_type,bad_rate_baseline,bad_rate_current,bad_rate_change_percentage_points
+reference_vs_control,primary,class,Z-test p_value,1.0,0.05,False,p_value,SUCCESS,categorical,0.3,0.3,0.0
+reference_vs_age_drift,primary,class,Z-test p_value,1.0,0.05,False,p_value,SUCCESS,categorical,0.3,0.3,0.0
+reference_vs_control_matched,primary,class,Z-test p_value,1.0,0.05,False,p_value,SUCCESS,categorical,0.3,0.3,0.0
+reference_vs_target_drift,primary,class,Z-test p_value,5.733031438470704e-07,0.05,True,p_value,FAIL,categorical,0.3,0.6,30.0
+reference_vs_combined_drift,primary,class,Z-test p_value,5.733031438470704e-07,0.05,True,p_value,FAIL,categorical,0.3,0.6,30.0
+control_vs_age_drift,diagnostic,class,Z-test p_value,1.0,0.05,False,p_value,SUCCESS,categorical,0.3,0.3,0.0
+control_matched_vs_target_drift,diagnostic,class,Z-test p_value,2.0078656124189465e-05,0.05,True,p_value,FAIL,categorical,0.3,0.6,30.0
+target_drift_vs_combined_drift,diagnostic,class,Z-test p_value,1.0,0.05,False,p_value,SUCCESS,categorical,0.6,0.6,0.0

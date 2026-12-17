@@ -1,0 +1,89 @@
+{
+  "source_processed_csv": "./data/processed/credit_g_processed.csv",
+  "source_sha256": "7e0c19fc0698573eff7b6455cbebd61ac0fae9e06330c0fa8c40338932148826",
+  "random_state": 42,
+  "method": "train_test_split test_size=0.40, then train_test_split test_size=0.50 on the holdout. Both calls are stratified by class.",
+  "shares": {
+    "train": 0.6,
+    "reference": 0.2,
+    "current": 0.2
+  },
+  "row_id_definition": "Позиция наблюдения в data/processed/credit_g_processed.csv до разделения. В исходном исследовании отдельного идентификатора клиента нет. row_id не входит в признаки модели.",
+  "drift_applied": false,
+  "splits": {
+    "train": {
+      "split": "train",
+      "n": 600,
+      "share_of_dataset": 0.6,
+      "n_good": 420,
+      "n_bad": 180,
+      "bad_rate": 0.3,
+      "n_female": 177,
+      "n_male": 423,
+      "female_share": 0.295,
+      "male_share": 0.705,
+      "age": {
+        "count": 600,
+        "mean": 35.545,
+        "std": 11.03362481,
+        "min": 19.0,
+        "q25": 27.0,
+        "median": 33.0,
+        "q75": 41.0,
+        "max": 75.0
+      },
+      "row_id_min": 0,
+      "row_id_max": 999
+    },
+    "reference": {
+      "split": "reference",
+      "n": 200,
+      "share_of_dataset": 0.2,
+      "n_good": 140,
+      "n_bad": 60,
+      "bad_rate": 0.3,
+      "n_female": 65,
+      "n_male": 135,
+      "female_share": 0.325,
+      "male_share": 0.675,
+      "age": {
+        "count": 200,
+        "mean": 35.965,
+        "std": 12.17641575,
+        "min": 20.0,
+        "q25": 26.0,
+        "median": 33.0,
+        "q75": 42.25,
+        "max": 75.0
+      },
+      "row_id_min": 6,
+      "row_id_max": 992
+    },
+    "current": {
+      "split": "current",
+      "n": 200,
+      "share_of_dataset": 0.2,
+      "n_good": 140,
+      "n_bad": 60,
+      "bad_rate": 0.3,
+      "n_female": 68,
+      "n_male": 132,
+      "female_share": 0.34,
+      "male_share": 0.66,
+      "age": {
+        "count": 200,
+        "mean": 35.13,
+        "std": 11.59938917,
+        "min": 19.0,
+        "q25": 26.0,
+        "median": 32.0,
+        "q75": 42.0,
+        "max": 74.0
+      },
+      "row_id_min": 1,
+      "row_id_max": 998
+    }
+  },
+  "intersections_empty": true,
+  "rows_preserved": 1000
+}

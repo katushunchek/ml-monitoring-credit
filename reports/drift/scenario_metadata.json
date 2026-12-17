@@ -1,0 +1,101 @@
+{
+  "source": "data/splits/current.csv",
+  "source_sha256": "4655eb3abfc5737c080cb0d2722b5e855f0ef222a228890ba6510c3f048ff607",
+  "source_rows": 200,
+  "models_refit": false,
+  "labels_rewritten": false,
+  "duplicates_created": false,
+  "age_shift_years": 5,
+  "why_n_100": "В Current 60 меток bad. Доля 40 good и 60 bad без замены меток и без дубликатов требует всех 60 строк bad и 40 строк good, всего 100 наблюдений. Выборка большего размера с такой долей из Current не собирается.",
+  "why_control_matched": "control содержит 200 строк. Сравнение target_drift из 100 строк с control смешивало бы смену доли классов и смену размера. control_matched сохраняет исходную долю 70/30 и имеет те же 100 наблюдений.",
+  "selection_changes_features": "Строки отбираются по метке класса. Признаки связаны с меткой, поэтому распределения входных признаков в target_drift и control_matched могут различаться. Этот эксперимент не доказывает чистый label shift и не является concept drift: правило, которым строке назначена метка, не менялось.",
+  "scenarios": {
+    "control": {
+      "method": "Построчная копия data/splits/current.csv без изменений.",
+      "random_state": null,
+      "changed_features": [],
+      "sampling": null,
+      "file": "./data/drift/control.csv",
+      "n": 200,
+      "n_good": 140,
+      "n_bad": 60,
+      "bad_rate": 0.3,
+      "age_mean": 35.13,
+      "age_min": 19.0,
+      "age_max": 74.0
+    },
+    "age_drift": {
+      "method": "Копия Current, в которой к age каждого наблюдения прибавлено 5 лет.",
+      "random_state": null,
+      "changed_features": [
+        "age"
+      ],
+      "sampling": null,
+      "file": "./data/drift/age_drift.csv",
+      "n": 200,
+      "n_good": 140,
+      "n_bad": 60,
+      "bad_rate": 0.3,
+      "age_mean": 40.13,
+      "age_min": 24.0,
+      "age_max": 79.0
+    },
+    "control_matched": {
+      "method": "Отбор без возвращения из Current: 70 строк good и 30 строк bad. Каждая группа отбирается pandas.DataFrame.sample с одним и тем же random_state. Файл упорядочен по row_id.",
+      "random_state": 42,
+      "changed_features": [],
+      "sampling": {
+        "n_good": 70,
+        "n_bad": 30,
+        "replace": false
+      },
+      "file": "./data/drift/control_matched.csv",
+      "n": 100,
+      "n_good": 70,
+      "n_bad": 30,
+      "bad_rate": 0.3,
+      "age_mean": 34.75,
+      "age_min": 20.0,
+      "age_max": 74.0
+    },
+    "target_drift": {
+      "method": "Отбор без возвращения из Current: 40 строк good и 60 строк bad. В Current только 60 меток bad, поэтому в сценарий входят все они. Метки существующих строк не переписываются. Файл упорядочен по row_id.",
+      "random_state": 42,
+      "changed_features": [],
+      "sampling": {
+        "n_good": 40,
+        "n_bad": 60,
+        "replace": false
+      },
+      "file": "./data/drift/target_drift.csv",
+      "n": 100,
+      "n_good": 40,
+      "n_bad": 60,
+      "bad_rate": 0.6,
+      "age_mean": 34.29,
+      "age_min": 19.0,
+      "age_max": 74.0
+    },
+    "combined_drift": {
+      "method": "Копия target_drift.csv, в которой к age каждого наблюдения прибавлено 5 лет.",
+      "random_state": 42,
+      "changed_features": [
+        "age"
+      ],
+      "sampling": {
+        "inherited_from": "target_drift",
+        "n_good": 40,
+        "n_bad": 60,
+        "replace": false
+      },
+      "file": "./data/drift/combined_drift.csv",
+      "n": 100,
+      "n_good": 40,
+      "n_bad": 60,
+      "bad_rate": 0.6,
+      "age_mean": 39.29,
+      "age_min": 24.0,
+      "age_max": 79.0
+    }
+  }
+}

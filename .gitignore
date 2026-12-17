@@ -1,0 +1,63 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets, tokens and credentials
+.env
+.env.*
+*.token
+*.tokens
+credentials.json
+auth.json
+.netrc
+.npmrc
+
+# OpenML download cache. The canonical extract is data/raw/credit_g.csv.
+data/raw/.openml_cache/
+
+# CatBoost writes this directory during training in later stages.
+catboost_info/
+
+# Local IDE, credentials and transfer bundles
+.cursor/
+.vscode/
+.idea/
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+*.zip

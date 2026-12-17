@@ -1,0 +1,201 @@
+﻿row_id,checking_status,duration,credit_history,purpose,credit_amount,savings_status,employment,installment_commitment,personal_status,other_parties,residence_since,property_magnitude,age,other_payment_plans,housing,existing_credits,job,num_dependents,own_telephone,foreign_worker,class,class_label,sex
+686,<0,6,existing paid,furniture/equipment,3062,<100,4<=X<7,1,male single,guarantor,2,car,26,none,own,1,skilled,1,yes,yes,0,good,male
+1,<0,12,existing paid,furniture/equipment,3844,<100,<1,2,female div/dep/mar,none,4,real estate,49,bank,own,1,unskilled resident,1,yes,yes,1,bad,female
+89,no checking,24,critical/other existing credit,new car,1495,<100,<1,3,female div/dep/mar,none,1,car,41,none,own,1,high qualif/self emp/mgmt,2,none,yes,1,bad,male
+2,0<=X<200,12,critical/other existing credit,furniture/equipment,1108,500<=X<1000,unemployed,3,male single,none,2,real estate,47,none,own,1,unskilled resident,1,none,yes,0,good,male
+587,no checking,18,delayed previously,business,1797,<100,1<=X<4,4,male single,none,2,car,22,bank,own,1,skilled,1,none,yes,0,good,male
+887,no checking,24,existing paid,radio/tv,1980,<100,>=7,3,male single,none,4,real estate,19,none,own,1,skilled,1,none,yes,1,bad,male
+726,no checking,6,existing paid,furniture/equipment,2442,<100,4<=X<7,2,male single,none,4,car,40,none,own,1,unskilled resident,1,yes,yes,0,good,male
+234,0<=X<200,45,critical/other existing credit,furniture/equipment,1552,no known savings,<1,4,male single,guarantor,1,real estate,43,none,own,1,skilled,2,none,yes,0,good,male
+796,<0,12,critical/other existing credit,radio/tv,1901,no known savings,1<=X<4,3,male single,none,2,real estate,52,none,own,1,unemp/unskilled non res,1,yes,yes,1,bad,male
+194,no checking,12,no credits/all paid,radio/tv,2728,<100,<1,2,male single,none,4,life insurance,22,none,own,2,skilled,1,none,yes,1,bad,male
+412,no checking,24,critical/other existing credit,radio/tv,1364,>=1000,>=7,4,male single,none,4,real estate,58,none,own,1,skilled,1,none,no,1,bad,male
+43,<0,18,critical/other existing credit,radio/tv,1478,<100,<1,4,female div/dep/mar,none,1,life insurance,36,none,own,1,high qualif/self emp/mgmt,2,yes,yes,0,good,male
+664,0<=X<200,24,existing paid,new car,2978,500<=X<1000,<1,3,female div/dep/mar,none,4,car,31,none,own,1,skilled,1,yes,yes,0,good,female
+896,no checking,24,existing paid,radio/tv,8471,<100,unemployed,4,male single,none,4,life insurance,44,none,own,1,unskilled resident,1,none,yes,0,good,female
+803,no checking,12,existing paid,new car,2133,<100,>=7,2,male single,none,4,real estate,24,none,own,2,high qualif/self emp/mgmt,1,none,yes,0,good,male
+475,0<=X<200,8,critical/other existing credit,radio/tv,2149,>=1000,4<=X<7,4,male div/sep,guarantor,2,life insurance,22,none,own,1,skilled,1,yes,yes,1,bad,female
+584,<0,24,critical/other existing credit,furniture/equipment,10623,>=1000,4<=X<7,1,male single,none,4,car,29,none,own,1,skilled,2,none,yes,0,good,female
+904,no checking,24,existing paid,radio/tv,250,<100,<1,4,male single,none,2,real estate,45,none,own,2,skilled,2,yes,yes,0,good,male
+942,0<=X<200,48,existing paid,furniture/equipment,2872,<100,>=7,4,male single,none,2,car,32,none,own,2,high qualif/self emp/mgmt,1,yes,yes,0,good,male
+157,no checking,18,existing paid,radio/tv,2255,<100,1<=X<4,4,male div/sep,guarantor,4,no known property,23,stores,own,1,skilled,1,yes,yes,0,good,male
+947,0<=X<200,24,critical/other existing credit,new car,609,<100,1<=X<4,4,female div/dep/mar,none,4,life insurance,28,stores,rent,2,skilled,1,yes,yes,0,good,male
+348,>=200,6,existing paid,furniture/equipment,1050,<100,unemployed,4,female div/dep/mar,none,1,life insurance,27,bank,own,1,high qualif/self emp/mgmt,1,none,yes,0,good,male
+78,0<=X<200,12,existing paid,education,1795,<100,1<=X<4,4,male single,none,2,car,56,none,own,1,skilled,1,yes,yes,0,good,male
+590,no checking,30,no credits/all paid,business,3234,>=1000,>=7,4,female div/dep/mar,none,4,life insurance,26,none,own,1,unskilled resident,1,none,yes,0,good,female
+370,0<=X<200,18,critical/other existing credit,radio/tv,2892,500<=X<1000,4<=X<7,3,male single,guarantor,1,life insurance,23,none,own,1,skilled,1,yes,yes,0,good,male
+801,no checking,16,existing paid,used car,14027,500<=X<1000,>=7,2,male single,none,4,real estate,21,none,own,1,skilled,2,none,yes,0,good,female
+917,0<=X<200,48,existing paid,education,3148,<100,1<=X<4,3,male single,none,3,no known property,34,stores,own,1,unskilled resident,1,yes,yes,1,bad,male
+884,no checking,30,critical/other existing credit,used car,5179,<100,1<=X<4,4,male single,none,4,life insurance,35,none,rent,2,skilled,1,none,yes,1,bad,male
+751,no checking,30,critical/other existing credit,radio/tv,12389,<100,>=7,3,male mar/wid,none,4,life insurance,59,bank,rent,2,skilled,1,yes,yes,1,bad,female
+958,no checking,24,critical/other existing credit,radio/tv,1913,100<=X<500,4<=X<7,4,female div/dep/mar,none,4,real estate,46,none,own,4,skilled,1,none,yes,1,bad,male
+902,0<=X<200,24,existing paid,furniture/equipment,707,<100,unemployed,4,male div/sep,none,1,no known property,29,none,own,1,skilled,1,yes,yes,0,good,male
+112,no checking,30,critical/other existing credit,radio/tv,976,<100,>=7,3,male single,none,4,car,27,none,own,2,skilled,1,yes,yes,0,good,male
+514,0<=X<200,12,no credits/all paid,radio/tv,1546,<100,4<=X<7,4,female div/dep/mar,none,1,no known property,60,none,own,2,skilled,1,yes,yes,0,good,male
+455,<0,16,existing paid,new car,339,500<=X<1000,1<=X<4,3,male single,none,4,car,32,none,own,4,skilled,1,none,no,0,good,female
+341,0<=X<200,15,delayed previously,furniture/equipment,929,>=1000,4<=X<7,4,male single,none,4,car,31,none,rent,2,skilled,1,yes,yes,0,good,female
+799,0<=X<200,30,existing paid,new car,1445,<100,1<=X<4,4,male single,none,3,life insurance,29,none,for free,1,unskilled resident,1,none,yes,0,good,male
+509,<0,6,existing paid,new car,6313,<100,>=7,4,male single,none,1,real estate,30,none,rent,2,unskilled resident,1,none,no,0,good,male
+575,no checking,18,critical/other existing credit,new car,1413,no known savings,1<=X<4,3,male mar/wid,none,4,car,28,none,rent,1,skilled,1,none,yes,0,good,female
+64,no checking,12,existing paid,furniture/equipment,660,<100,>=7,2,male single,none,4,car,26,none,for free,2,high qualif/self emp/mgmt,1,yes,yes,0,good,female
+122,0<=X<200,21,existing paid,furniture/equipment,18424,no known savings,<1,4,female div/dep/mar,none,1,car,48,none,for free,1,skilled,1,none,yes,0,good,male
+752,<0,15,delayed previously,education,428,<100,>=7,1,male single,none,4,no known property,43,none,own,2,skilled,1,yes,yes,0,good,female
+611,no checking,10,existing paid,radio/tv,4272,no known savings,>=7,4,female div/dep/mar,none,3,car,51,none,own,1,skilled,1,none,yes,1,bad,female
+696,no checking,48,no credits/all paid,radio/tv,1503,<100,4<=X<7,3,male single,none,2,life insurance,39,none,for free,1,skilled,1,yes,yes,0,good,male
+528,<0,13,existing paid,furniture/equipment,1800,500<=X<1000,1<=X<4,3,female div/dep/mar,none,4,car,36,none,own,3,skilled,1,yes,yes,1,bad,male
+363,0<=X<200,9,critical/other existing credit,education,1049,<100,>=7,3,male single,none,2,car,27,none,own,1,high qualif/self emp/mgmt,1,yes,yes,0,good,male
+160,<0,48,critical/other existing credit,furniture/equipment,7511,no known savings,1<=X<4,3,female div/dep/mar,none,4,car,25,none,rent,1,unskilled resident,1,yes,yes,0,good,male
+308,no checking,18,existing paid,radio/tv,7678,<100,1<=X<4,4,female div/dep/mar,none,2,no known property,23,bank,for free,1,skilled,2,none,yes,1,bad,female
+998,<0,15,existing paid,furniture/equipment,2292,no known savings,>=7,1,male mar/wid,none,3,car,29,none,for free,1,skilled,1,none,yes,1,bad,male
+842,0<=X<200,48,no credits/all paid,radio/tv,1940,<100,<1,4,female div/dep/mar,none,1,life insurance,35,none,for free,1,unemp/unskilled non res,1,yes,no,1,bad,female
+886,no checking,24,delayed previously,furniture/equipment,1175,<100,1<=X<4,2,female div/dep/mar,guarantor,1,real estate,36,none,own,1,skilled,1,none,yes,0,good,male
+149,no checking,36,critical/other existing credit,business,3959,<100,4<=X<7,1,female div/dep/mar,none,4,real estate,54,none,own,1,unskilled resident,1,none,yes,0,good,male
+570,<0,6,existing paid,repairs,3105,<100,>=7,2,male mar/wid,none,2,car,48,none,own,1,unskilled resident,1,none,yes,1,bad,female
+755,no checking,42,existing paid,new car,2924,no known savings,>=7,4,male single,none,3,real estate,28,bank,own,1,skilled,1,none,yes,1,bad,female
+346,0<=X<200,36,critical/other existing credit,radio/tv,2625,<100,unemployed,2,female div/dep/mar,none,4,real estate,29,none,own,2,skilled,2,yes,yes,0,good,male
+977,no checking,12,existing paid,new car,9960,<100,1<=X<4,1,male single,none,4,real estate,48,none,own,2,skilled,1,none,yes,0,good,male
+715,0<=X<200,9,existing paid,furniture/equipment,2051,100<=X<500,4<=X<7,2,male mar/wid,none,3,no known property,45,none,own,1,high qualif/self emp/mgmt,2,none,yes,0,good,male
+841,0<=X<200,24,existing paid,furniture/equipment,6350,<100,4<=X<7,3,male single,none,4,real estate,45,none,own,1,high qualif/self emp/mgmt,1,yes,yes,0,good,male
+718,no checking,12,critical/other existing credit,used car,362,<100,1<=X<4,1,male single,none,4,no known property,47,none,rent,1,skilled,1,yes,no,0,good,male
+477,<0,6,existing paid,other,4605,500<=X<1000,1<=X<4,4,male single,none,3,car,35,none,own,1,unskilled resident,2,none,yes,0,good,male
+938,0<=X<200,15,existing paid,business,10144,<100,1<=X<4,4,male single,none,4,real estate,25,none,own,2,skilled,1,none,yes,1,bad,male
+46,no checking,12,delayed previously,used car,3181,<100,4<=X<7,4,male single,none,2,car,32,none,rent,2,skilled,1,none,yes,0,good,male
+293,<0,15,existing paid,new car,2511,<100,1<=X<4,4,female div/dep/mar,none,1,car,28,none,own,3,unskilled resident,1,none,yes,0,good,male
+221,0<=X<200,15,existing paid,radio/tv,926,no known savings,1<=X<4,2,female div/dep/mar,none,2,car,26,none,own,1,skilled,1,yes,yes,0,good,female
+832,<0,48,critical/other existing credit,used car,1209,no known savings,1<=X<4,4,male single,none,2,car,34,none,rent,1,unskilled resident,2,yes,yes,1,bad,male
+349,no checking,13,existing paid,used car,1386,<100,4<=X<7,4,male single,none,4,car,27,none,rent,1,skilled,1,none,yes,1,bad,male
+447,no checking,27,critical/other existing credit,radio/tv,5951,<100,1<=X<4,3,male mar/wid,co applicant,2,no known property,23,none,own,2,skilled,1,none,yes,0,good,male
+30,no checking,15,critical/other existing credit,radio/tv,1316,<100,<1,4,male single,none,2,life insurance,29,none,own,1,high qualif/self emp/mgmt,1,yes,yes,0,good,male
+630,0<=X<200,36,existing paid,used car,3079,<100,>=7,4,male single,none,2,real estate,40,none,rent,2,skilled,2,none,yes,0,good,female
+547,<0,6,existing paid,new car,10127,<100,>=7,3,male single,none,2,life insurance,35,bank,own,1,unemp/unskilled non res,1,none,yes,0,good,male
+513,<0,30,existing paid,furniture/equipment,1042,<100,4<=X<7,2,female div/dep/mar,none,2,car,64,none,rent,1,skilled,1,none,yes,0,good,male
+423,no checking,24,critical/other existing credit,radio/tv,10875,100<=X<500,>=7,4,male single,none,4,real estate,35,bank,own,1,skilled,1,none,yes,0,good,male
+704,>=200,60,critical/other existing credit,radio/tv,1412,<100,1<=X<4,2,female div/dep/mar,none,4,real estate,28,none,own,1,skilled,1,none,yes,0,good,female
+592,>=200,36,existing paid,business,3599,<100,1<=X<4,3,female div/dep/mar,none,4,car,25,none,own,1,unskilled resident,1,none,yes,0,good,female
+259,<0,12,delayed previously,radio/tv,5152,<100,1<=X<4,4,male single,guarantor,2,life insurance,24,none,rent,2,high qualif/self emp/mgmt,1,none,yes,0,good,female
+71,>=200,30,existing paid,radio/tv,1200,<100,1<=X<4,4,female div/dep/mar,co applicant,2,life insurance,29,none,own,1,skilled,2,none,yes,0,good,male
+915,no checking,12,existing paid,new car,1544,<100,4<=X<7,1,male single,none,2,car,31,stores,for free,1,skilled,1,yes,yes,1,bad,female
+229,0<=X<200,24,critical/other existing credit,furniture/equipment,1455,no known savings,>=7,4,male mar/wid,none,2,life insurance,26,bank,own,2,skilled,1,yes,yes,0,good,male
+165,<0,12,existing paid,new car,585,<100,4<=X<7,1,male single,none,4,life insurance,23,none,rent,2,skilled,1,none,yes,0,good,male
+943,0<=X<200,20,existing paid,business,1905,<100,unemployed,4,male single,none,4,real estate,36,none,rent,1,skilled,1,yes,yes,0,good,male
+897,0<=X<200,21,critical/other existing credit,radio/tv,1275,no known savings,unemployed,4,female div/dep/mar,none,4,life insurance,24,none,for free,2,unskilled resident,2,yes,yes,0,good,female
+295,no checking,12,critical/other existing credit,new car,9436,no known savings,<1,3,male single,guarantor,4,no known property,28,bank,own,1,high qualif/self emp/mgmt,1,yes,yes,1,bad,female
+515,>=200,24,existing paid,used car,1549,100<=X<500,4<=X<7,3,male single,none,4,life insurance,33,none,own,1,skilled,2,none,yes,0,good,female
+675,>=200,12,no credits/all paid,new car,6199,>=1000,4<=X<7,2,female div/dep/mar,none,4,car,23,none,own,1,skilled,1,none,yes,0,good,female
+85,0<=X<200,12,no credits/all paid,furniture/equipment,7596,<100,1<=X<4,2,male single,none,2,life insurance,34,bank,for free,3,skilled,1,none,yes,0,good,female
+304,<0,21,existing paid,used car,1484,<100,1<=X<4,4,female div/dep/mar,none,3,life insurance,28,none,own,1,skilled,2,none,yes,1,bad,male
+532,<0,28,existing paid,furniture/equipment,4796,<100,1<=X<4,4,male single,none,2,no known property,39,none,own,1,unskilled resident,1,none,yes,0,good,male
+658,<0,18,delayed previously,radio/tv,2576,<100,1<=X<4,4,female div/dep/mar,none,4,no known property,23,none,rent,1,high qualif/self emp/mgmt,1,yes,yes,0,good,female
+537,0<=X<200,18,existing paid,used car,7057,100<=X<500,>=7,4,male single,none,4,real estate,43,stores,own,1,unemp/unskilled non res,1,yes,yes,0,good,female
+291,no checking,18,all paid,domestic appliance,1285,500<=X<1000,4<=X<7,4,male single,none,4,real estate,23,none,own,1,skilled,2,none,yes,1,bad,male
+683,no checking,6,existing paid,business,2993,<100,<1,4,female div/dep/mar,none,3,car,48,none,rent,2,skilled,1,yes,yes,0,good,male
+435,no checking,12,critical/other existing credit,radio/tv,3660,no known savings,<1,2,male mar/wid,none,4,life insurance,63,none,rent,1,skilled,1,none,yes,1,bad,male
+28,no checking,11,critical/other existing credit,furniture/equipment,2241,no known savings,1<=X<4,4,female div/dep/mar,none,4,car,36,bank,rent,1,skilled,1,none,yes,0,good,male
+634,0<=X<200,27,delayed previously,new car,745,<100,<1,4,male single,none,4,car,50,none,rent,1,skilled,1,none,yes,1,bad,female
+921,0<=X<200,12,delayed previously,furniture/equipment,1572,<100,>=7,1,male single,none,1,car,38,none,for free,2,skilled,1,none,yes,0,good,male
+846,0<=X<200,24,no credits/all paid,radio/tv,1240,no known savings,4<=X<7,1,male div/sep,none,2,no known property,20,none,rent,2,unskilled resident,1,none,yes,1,bad,male
+311,<0,12,existing paid,new car,1355,no known savings,4<=X<7,1,female div/dep/mar,none,1,life insurance,36,none,own,1,skilled,1,none,yes,0,good,male
+524,0<=X<200,7,existing paid,radio/tv,1282,<100,>=7,2,female div/dep/mar,none,1,no known property,26,bank,own,2,unskilled resident,1,none,yes,0,good,female
+99,0<=X<200,15,existing paid,new car,2679,<100,1<=X<4,2,male single,none,4,no known property,39,none,rent,1,high qualif/self emp/mgmt,1,none,yes,0,good,male
+353,>=200,18,existing paid,furniture/equipment,5103,<100,1<=X<4,3,male single,none,2,real estate,37,none,own,2,skilled,2,none,yes,1,bad,male
+276,no checking,24,existing paid,new car,1278,500<=X<1000,4<=X<7,4,male mar/wid,none,4,no known property,23,none,rent,2,high qualif/self emp/mgmt,1,yes,yes,0,good,female
+870,no checking,18,existing paid,radio/tv,1768,100<=X<500,4<=X<7,4,male single,none,4,car,42,none,rent,1,skilled,2,none,yes,0,good,female
+889,no checking,15,delayed previously,new car,4169,<100,<1,2,male single,none,1,real estate,23,none,own,2,skilled,1,none,yes,0,good,male
+254,no checking,54,critical/other existing credit,new car,1520,100<=X<500,4<=X<7,2,female div/dep/mar,none,4,car,31,none,rent,2,skilled,1,yes,yes,0,good,male
+794,0<=X<200,18,existing paid,business,3857,<100,1<=X<4,3,male single,none,4,no known property,22,none,own,2,skilled,1,yes,yes,0,good,male
+336,no checking,24,delayed previously,used car,1808,<100,1<=X<4,4,male single,none,2,car,32,none,own,2,skilled,1,yes,yes,0,good,female
+95,no checking,45,delayed previously,used car,1743,<100,unemployed,4,female div/dep/mar,none,2,life insurance,41,none,own,1,skilled,2,yes,yes,1,bad,male
+79,<0,6,existing paid,new car,2299,<100,1<=X<4,1,male single,none,4,real estate,24,none,for free,2,high qualif/self emp/mgmt,1,yes,yes,0,good,male
+562,no checking,21,all paid,business,3114,<100,4<=X<7,4,female div/dep/mar,none,2,real estate,52,none,for free,1,skilled,1,none,yes,0,good,female
+168,no checking,24,critical/other existing credit,furniture/equipment,2779,no known savings,4<=X<7,1,male single,none,3,car,28,bank,own,1,skilled,1,none,no,0,good,female
+802,<0,24,critical/other existing credit,new car,5804,100<=X<500,<1,4,female div/dep/mar,guarantor,4,no known property,26,none,own,2,skilled,1,yes,yes,0,good,female
+729,0<=X<200,30,critical/other existing credit,repairs,3972,100<=X<500,1<=X<4,3,male div/sep,none,4,life insurance,63,none,rent,2,high qualif/self emp/mgmt,1,none,yes,0,good,male
+745,no checking,6,existing paid,used car,2788,no known savings,>=7,3,male single,none,4,car,28,none,own,3,high qualif/self emp/mgmt,1,none,yes,0,good,male
+793,no checking,24,critical/other existing credit,new car,6872,<100,1<=X<4,1,male single,guarantor,2,car,29,none,own,1,high qualif/self emp/mgmt,2,none,yes,0,good,male
+640,<0,60,delayed previously,business,12749,no known savings,1<=X<4,2,female div/dep/mar,none,2,life insurance,24,none,own,1,high qualif/self emp/mgmt,2,none,yes,1,bad,female
+804,0<=X<200,12,existing paid,new car,4530,100<=X<500,<1,1,male single,none,2,life insurance,51,none,own,1,unskilled resident,1,none,yes,0,good,female
+654,no checking,39,critical/other existing credit,education,11816,<100,4<=X<7,1,female div/dep/mar,none,4,real estate,45,none,rent,1,unskilled resident,2,none,yes,0,good,male
+417,no checking,30,no credits/all paid,furniture/equipment,7824,<100,>=7,1,female div/dep/mar,none,2,real estate,38,none,own,2,skilled,1,yes,yes,0,good,female
+781,no checking,45,existing paid,radio/tv,2606,<100,unemployed,1,male single,none,2,life insurance,21,none,own,1,skilled,1,none,yes,0,good,male
+337,no checking,18,existing paid,new car,4351,no known savings,1<=X<4,4,male single,none,1,no known property,37,bank,own,1,skilled,1,none,yes,1,bad,female
+534,<0,7,existing paid,radio/tv,4583,<100,>=7,3,male single,none,4,life insurance,23,bank,own,3,skilled,1,none,yes,0,good,male
+746,no checking,6,existing paid,furniture/equipment,1597,100<=X<500,>=7,1,female div/dep/mar,none,4,car,28,bank,own,2,skilled,1,none,yes,0,good,female
+187,no checking,6,critical/other existing credit,business,15945,<100,1<=X<4,4,male single,none,1,real estate,37,none,own,1,unskilled resident,1,none,yes,0,good,male
+633,0<=X<200,36,delayed previously,used car,1845,<100,1<=X<4,2,male single,none,4,life insurance,36,none,own,2,skilled,1,none,yes,1,bad,female
+317,<0,24,existing paid,repairs,14896,<100,>=7,4,male div/sep,co applicant,2,real estate,32,none,own,1,skilled,1,none,yes,0,good,female
+614,0<=X<200,18,existing paid,radio/tv,939,<100,<1,1,male single,none,2,car,27,none,own,2,high qualif/self emp/mgmt,1,yes,yes,1,bad,female
+948,0<=X<200,18,critical/other existing credit,radio/tv,1943,<100,<1,3,female div/dep/mar,none,4,life insurance,28,none,rent,1,high qualif/self emp/mgmt,1,none,yes,1,bad,male
+332,0<=X<200,12,critical/other existing credit,used car,5511,<100,1<=X<4,4,female div/dep/mar,none,4,life insurance,32,bank,own,1,skilled,1,none,yes,1,bad,female
+552,no checking,10,existing paid,furniture/equipment,1898,no known savings,1<=X<4,4,female div/dep/mar,none,3,car,37,bank,rent,1,unskilled resident,1,yes,yes,1,bad,male
+854,0<=X<200,24,existing paid,used car,2030,<100,1<=X<4,2,female div/dep/mar,none,2,car,31,none,own,3,skilled,1,none,yes,0,good,male
+993,<0,54,critical/other existing credit,business,3959,>=1000,<1,1,male mar/wid,none,2,real estate,41,none,rent,1,skilled,1,yes,yes,0,good,male
+697,no checking,28,all paid,radio/tv,6999,no known savings,4<=X<7,4,female div/dep/mar,none,1,car,23,none,own,1,unskilled resident,1,yes,yes,0,good,female
+139,no checking,24,existing paid,furniture/equipment,385,<100,1<=X<4,2,male single,none,4,real estate,44,none,rent,1,skilled,1,none,yes,0,good,female
+191,<0,12,critical/other existing credit,furniture/equipment,1275,<100,>=7,2,female div/dep/mar,none,2,real estate,34,bank,own,1,high qualif/self emp/mgmt,2,none,yes,1,bad,male
+608,no checking,24,existing paid,radio/tv,1715,>=1000,>=7,2,male single,none,1,real estate,46,none,own,2,unskilled resident,1,none,yes,0,good,male
+425,no checking,6,existing paid,used car,1533,no known savings,1<=X<4,2,male div/sep,none,4,life insurance,42,none,own,2,skilled,1,none,yes,0,good,male
+485,<0,12,critical/other existing credit,new car,2404,<100,>=7,4,male single,none,1,car,35,bank,own,1,skilled,1,none,yes,1,bad,male
+519,no checking,24,existing paid,radio/tv,4057,<100,<1,2,female div/dep/mar,none,2,no known property,50,none,own,2,skilled,1,none,yes,0,good,male
+242,<0,24,existing paid,education,2096,<100,1<=X<4,1,male single,none,2,car,42,none,own,1,skilled,1,none,yes,1,bad,male
+790,no checking,48,critical/other existing credit,new car,3149,<100,4<=X<7,4,male single,none,3,life insurance,37,none,own,1,skilled,1,none,yes,1,bad,female
+465,<0,36,existing paid,furniture/equipment,1103,100<=X<500,>=7,4,male single,none,1,car,68,none,for free,1,skilled,1,yes,yes,0,good,male
+282,0<=X<200,6,existing paid,new car,3612,<100,>=7,2,male single,none,4,real estate,33,none,rent,1,skilled,1,yes,yes,0,good,male
+419,0<=X<200,36,critical/other existing credit,used car,1047,>=1000,<1,3,male single,none,4,car,26,none,own,2,unskilled resident,1,none,yes,1,bad,female
+222,no checking,15,existing paid,education,1347,<100,>=7,4,female div/dep/mar,none,2,car,42,none,own,1,skilled,1,yes,yes,0,good,male
+691,no checking,10,existing paid,furniture/equipment,4712,<100,4<=X<7,2,male single,none,4,life insurance,63,none,own,2,skilled,1,yes,yes,0,good,female
+159,no checking,18,critical/other existing credit,business,700,<100,1<=X<4,4,male single,none,2,life insurance,32,none,rent,1,skilled,1,yes,yes,0,good,male
+572,0<=X<200,18,existing paid,used car,6260,no known savings,<1,4,female div/dep/mar,none,4,real estate,49,none,own,3,high qualif/self emp/mgmt,1,none,yes,0,good,female
+226,<0,18,existing paid,education,8588,<100,1<=X<4,4,female div/dep/mar,guarantor,2,real estate,33,bank,rent,2,unskilled resident,1,yes,yes,1,bad,male
+725,<0,9,existing paid,furniture/equipment,683,no known savings,<1,4,male single,none,1,life insurance,38,none,own,1,skilled,1,yes,yes,0,good,female
+11,0<=X<200,18,existing paid,furniture/equipment,2101,>=1000,4<=X<7,4,male single,none,2,no known property,68,none,own,1,skilled,1,none,yes,1,bad,female
+791,0<=X<200,9,existing paid,business,882,<100,unemployed,3,male single,none,4,no known property,21,none,own,1,high qualif/self emp/mgmt,1,yes,yes,0,good,male
+205,<0,12,critical/other existing credit,radio/tv,2302,<100,1<=X<4,4,male mar/wid,none,4,real estate,43,none,rent,1,skilled,1,none,yes,0,good,male
+646,<0,10,existing paid,new car,3617,<100,4<=X<7,4,female div/dep/mar,co applicant,1,life insurance,37,none,own,1,skilled,1,none,yes,0,good,male
+22,>=200,36,critical/other existing credit,education,976,<100,>=7,4,male single,none,4,life insurance,24,none,own,2,skilled,2,none,yes,0,good,male
+204,0<=X<200,18,existing paid,furniture/equipment,2820,<100,1<=X<4,4,male div/sep,none,4,no known property,55,none,for free,1,unskilled resident,1,yes,yes,0,good,male
+756,no checking,12,existing paid,business,2528,<100,<1,1,male single,none,1,life insurance,58,none,for free,2,skilled,1,none,yes,0,good,male
+436,<0,18,critical/other existing credit,radio/tv,2631,<100,1<=X<4,4,female div/dep/mar,none,4,car,24,none,rent,1,skilled,2,none,yes,0,good,male
+860,no checking,24,no credits/all paid,business,5433,<100,1<=X<4,4,male mar/wid,none,2,car,38,none,own,1,skilled,1,yes,yes,0,good,male
+768,<0,9,existing paid,radio/tv,1188,no known savings,1<=X<4,3,female div/dep/mar,none,2,real estate,27,bank,own,1,skilled,1,none,yes,0,good,male
+134,no checking,12,existing paid,new car,4308,no known savings,<1,2,female div/dep/mar,none,4,real estate,21,none,own,1,high qualif/self emp/mgmt,1,none,yes,0,good,female
+542,>=200,13,existing paid,business,1237,100<=X<500,<1,4,female div/dep/mar,none,1,no known property,40,none,own,1,unemp/unskilled non res,1,none,yes,1,bad,male
+890,>=200,48,critical/other existing credit,new car,1364,<100,4<=X<7,4,male mar/wid,none,2,no known property,29,none,own,1,skilled,1,yes,yes,0,good,male
+858,<0,9,existing paid,furniture/equipment,2745,<100,>=7,4,male single,none,4,life insurance,42,none,own,2,unskilled resident,1,none,yes,1,bad,female
+155,<0,24,critical/other existing credit,new car,2279,<100,>=7,2,male single,none,4,life insurance,25,none,own,1,skilled,2,none,yes,1,bad,female
+699,no checking,6,no credits/all paid,new car,2346,no known savings,>=7,2,male mar/wid,none,1,real estate,74,none,rent,2,unskilled resident,1,none,yes,0,good,male
+209,<0,24,critical/other existing credit,radio/tv,2241,<100,unemployed,2,male single,none,2,car,20,none,own,3,skilled,1,yes,yes,0,good,male
+409,no checking,10,existing paid,furniture/equipment,1113,<100,<1,2,female div/dep/mar,none,3,life insurance,24,none,own,1,unskilled resident,2,none,yes,1,bad,male
+479,<0,24,all paid,furniture/equipment,1592,no known savings,1<=X<4,1,male single,none,3,life insurance,34,none,own,2,skilled,1,yes,yes,0,good,male
+926,<0,48,existing paid,radio/tv,7472,<100,<1,3,female div/dep/mar,none,4,life insurance,23,bank,rent,1,skilled,1,none,yes,0,good,female
+826,0<=X<200,20,critical/other existing credit,business,730,<100,>=7,4,male mar/wid,none,2,no known property,30,none,own,1,skilled,1,yes,yes,1,bad,female
+662,no checking,24,existing paid,radio/tv,2427,<100,>=7,4,male single,guarantor,4,life insurance,26,none,own,1,skilled,1,none,yes,0,good,male
+792,no checking,60,existing paid,new car,1154,<100,1<=X<4,4,male mar/wid,none,4,no known property,21,stores,rent,1,skilled,1,none,yes,0,good,male
+563,<0,30,existing paid,furniture/equipment,4006,<100,>=7,2,male single,none,2,real estate,31,none,own,2,skilled,2,none,yes,1,bad,male
+800,<0,21,critical/other existing credit,new car,1221,>=1000,1<=X<4,1,female div/dep/mar,none,4,no known property,25,none,own,1,unskilled resident,1,none,yes,0,good,male
+138,no checking,15,delayed previously,furniture/equipment,4221,no known savings,<1,4,female div/dep/mar,guarantor,4,real estate,44,none,own,2,skilled,1,none,yes,0,good,male
+219,>=200,24,delayed previously,new car,15672,<100,4<=X<7,4,male single,co applicant,2,car,26,none,own,3,high qualif/self emp/mgmt,1,none,yes,0,good,female
+698,0<=X<200,18,existing paid,radio/tv,841,no known savings,<1,4,male single,none,2,no known property,54,bank,rent,1,skilled,1,none,yes,0,good,male
+279,no checking,36,critical/other existing credit,used car,1766,>=1000,1<=X<4,1,male single,none,3,car,32,bank,for free,3,unskilled resident,1,none,yes,0,good,male
+714,0<=X<200,12,all paid,new car,750,500<=X<1000,4<=X<7,4,male single,none,1,real estate,49,none,for free,1,unskilled resident,2,yes,yes,1,bad,male
+338,no checking,7,critical/other existing credit,used car,1881,no known savings,1<=X<4,3,male div/sep,none,4,real estate,28,none,rent,2,unskilled resident,1,yes,yes,0,good,male
+564,0<=X<200,21,critical/other existing credit,repairs,6187,<100,<1,2,male single,none,4,real estate,28,none,own,1,skilled,1,none,yes,0,good,male
+663,no checking,21,existing paid,furniture/equipment,10477,<100,<1,4,female div/dep/mar,none,2,life insurance,55,none,own,1,skilled,1,yes,yes,0,good,male
+750,<0,18,existing paid,furniture/equipment,2859,100<=X<500,1<=X<4,2,male single,none,4,real estate,35,none,for free,2,skilled,1,yes,yes,0,good,female
+681,no checking,12,existing paid,new car,3832,<100,>=7,4,female div/dep/mar,guarantor,3,real estate,24,none,rent,2,skilled,1,yes,yes,0,good,male
+647,>=200,36,critical/other existing credit,radio/tv,2825,<100,1<=X<4,4,male mar/wid,none,2,real estate,47,none,rent,1,unskilled resident,1,yes,yes,1,bad,female
+900,>=200,12,existing paid,business,2775,no known savings,4<=X<7,2,female div/dep/mar,none,2,real estate,36,none,own,1,skilled,1,none,yes,1,bad,male
+996,no checking,60,critical/other existing credit,radio/tv,1403,100<=X<500,4<=X<7,3,female div/dep/mar,guarantor,3,real estate,42,none,for free,1,skilled,2,none,yes,0,good,male
+299,<0,6,existing paid,radio/tv,3966,<100,1<=X<4,1,male single,none,4,life insurance,25,none,own,1,skilled,1,yes,yes,0,good,male
+965,>=200,18,existing paid,used car,1136,<100,>=7,4,male single,none,4,no known property,24,bank,rent,2,skilled,1,none,yes,0,good,female
+14,0<=X<200,24,critical/other existing credit,radio/tv,1591,no known savings,4<=X<7,4,female div/dep/mar,none,2,real estate,32,none,own,2,unskilled resident,1,none,yes,0,good,female
+936,<0,4,no credits/all paid,radio/tv,1582,<100,1<=X<4,1,male single,none,4,real estate,21,none,own,2,skilled,1,none,yes,1,bad,female
+848,<0,24,existing paid,radio/tv,7408,no known savings,1<=X<4,2,female div/dep/mar,guarantor,3,life insurance,27,none,own,2,unskilled resident,1,yes,no,0,good,male
+924,>=200,18,critical/other existing credit,radio/tv,1289,no known savings,4<=X<7,2,male single,none,4,real estate,68,none,own,1,unskilled resident,1,yes,yes,1,bad,male
+840,<0,12,critical/other existing credit,radio/tv,6761,<100,1<=X<4,4,female div/dep/mar,none,4,car,34,none,own,1,skilled,1,yes,no,1,bad,male
+257,no checking,48,existing paid,used car,6288,<100,4<=X<7,1,female div/dep/mar,none,1,life insurance,34,none,own,2,skilled,1,yes,yes,1,bad,male
+334,0<=X<200,21,existing paid,retraining,4110,no known savings,4<=X<7,2,male single,none,4,car,24,bank,rent,1,unskilled resident,1,yes,yes,1,bad,male
+283,<0,4,existing paid,business,3031,no known savings,>=7,3,male single,none,2,real estate,28,none,rent,2,unskilled resident,1,yes,yes,0,good,male
+598,no checking,6,existing paid,furniture/equipment,9398,no known savings,1<=X<4,4,female div/dep/mar,none,2,life insurance,57,none,own,1,high qualif/self emp/mgmt,1,none,yes,1,bad,male
+578,0<=X<200,48,existing paid,furniture/equipment,1299,no known savings,4<=X<7,4,male single,none,1,car,25,none,own,2,skilled,1,yes,yes,1,bad,male
+941,<0,24,existing paid,new car,10961,100<=X<500,1<=X<4,2,male single,none,3,life insurance,24,none,for free,3,unemp/unskilled non res,1,yes,yes,0,good,male
+379,no checking,36,critical/other existing credit,new car,2415,no known savings,unemployed,2,male single,none,4,real estate,40,bank,own,1,skilled,1,yes,yes,0,good,female

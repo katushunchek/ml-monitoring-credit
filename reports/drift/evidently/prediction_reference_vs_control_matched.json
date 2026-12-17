@@ -1,0 +1,80 @@
+{
+  "metrics": [
+    {
+      "id": "a94d978ec948936ac25df4a5d7be0a7f",
+      "metric_name": "ValueDrift(column=prediction_probability,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "prediction_probability",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.7783973524742297
+    },
+    {
+      "id": "43dcb915b05baf526b0ca74b4d4d7e3e",
+      "metric_name": "ValueDrift(column=prediction_class,method=Z-test p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "prediction_class",
+        "method": "Z-test p_value",
+        "threshold": 0.05
+      },
+      "value": 1.0
+    }
+  ],
+  "tests": [
+    {
+      "id": "drift",
+      "name": "Value Drift for column prediction_probability",
+      "description": "Drift score is 0.78. The drift detection method is K-S p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "a94d978ec948936ac25df4a5d7be0a7f",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "prediction_probability",
+          "method": "K-S p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "a94d978ec948936ac25df4a5d7be0a7f"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column prediction_class",
+      "description": "Drift score is 1.00. The drift detection method is Z-test p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "43dcb915b05baf526b0ca74b4d4d7e3e",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "prediction_class",
+          "method": "Z-test p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "43dcb915b05baf526b0ca74b4d4d7e3e"
+      }
+    }
+  ]
+}

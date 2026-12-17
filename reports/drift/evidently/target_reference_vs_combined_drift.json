@@ -1,0 +1,43 @@
+{
+  "metrics": [
+    {
+      "id": "cc2f71d4832ae7d78184fb70e81920b2",
+      "metric_name": "ValueDrift(column=class,method=Z-test p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "class",
+        "method": "Z-test p_value",
+        "threshold": 0.05
+      },
+      "value": 5.733031438470704e-07
+    }
+  ],
+  "tests": [
+    {
+      "id": "drift",
+      "name": "Value Drift for column class",
+      "description": "Drift score is 0.00. The drift detection method is Z-test p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "cc2f71d4832ae7d78184fb70e81920b2",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "class",
+          "method": "Z-test p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "FAIL",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "cc2f71d4832ae7d78184fb70e81920b2"
+      }
+    }
+  ]
+}

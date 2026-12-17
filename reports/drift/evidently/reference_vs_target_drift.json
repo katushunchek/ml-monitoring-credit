@@ -1,0 +1,834 @@
+{
+  "metrics": [
+    {
+      "id": "a6acbd4747a16d6da2d0b522b31f5f9f",
+      "metric_name": "DriftedColumnsCount(columns=checking_status,duration,credit_history,purpose,credit_amount,savings_status,employment,installment_commitment,personal_status,other_parties,residence_since,property_magnitude,age,other_payment_plans,housing,existing_credits,job,num_dependents,own_telephone,foreign_worker,drift_share=0.5)",
+      "config": {
+        "type": "evidently:metric_v2:DriftedColumnsCount",
+        "columns": [
+          "checking_status",
+          "duration",
+          "credit_history",
+          "purpose",
+          "credit_amount",
+          "savings_status",
+          "employment",
+          "installment_commitment",
+          "personal_status",
+          "other_parties",
+          "residence_since",
+          "property_magnitude",
+          "age",
+          "other_payment_plans",
+          "housing",
+          "existing_credits",
+          "job",
+          "num_dependents",
+          "own_telephone",
+          "foreign_worker"
+        ],
+        "drift_share": 0.5
+      },
+      "value": {
+        "count": 3.0,
+        "share": 0.15
+      }
+    },
+    {
+      "id": "00541359bbde665af51412f4e464fb59",
+      "metric_name": "ValueDrift(column=checking_status,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "checking_status",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.14985524981549203
+    },
+    {
+      "id": "8e5145d9efc533b299700477e3ca65af",
+      "metric_name": "ValueDrift(column=duration,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "duration",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.3336244917268256
+    },
+    {
+      "id": "d4643879d004dfc2c2c0eeeb2acc06f4",
+      "metric_name": "ValueDrift(column=credit_history,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "credit_history",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.006197364088378466
+    },
+    {
+      "id": "213f9789e1a830562443959639c44bab",
+      "metric_name": "ValueDrift(column=purpose,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "purpose",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.01893204043295569
+    },
+    {
+      "id": "6d49e6ce073030b3fd1dc516eba01dde",
+      "metric_name": "ValueDrift(column=credit_amount,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "credit_amount",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.3870644102581624
+    },
+    {
+      "id": "e7b878f558755f28aa79807468781358",
+      "metric_name": "ValueDrift(column=savings_status,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "savings_status",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.25052811990498086
+    },
+    {
+      "id": "7a66f6286c595f05793141ca12b52f91",
+      "metric_name": "ValueDrift(column=employment,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "employment",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.21850642744442675
+    },
+    {
+      "id": "819d2406ff5b7e5e0d68e3981ee6c071",
+      "metric_name": "ValueDrift(column=installment_commitment,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "installment_commitment",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.4114461075627781
+    },
+    {
+      "id": "599ff3c80439c37150c93e8ad4da041e",
+      "metric_name": "ValueDrift(column=personal_status,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "personal_status",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.4013125346374753
+    },
+    {
+      "id": "20beeb6eaa17b318db673c271b7a3453",
+      "metric_name": "ValueDrift(column=other_parties,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "other_parties",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.5934874977560279
+    },
+    {
+      "id": "3e61e19c635ce60a35785d43f6a6f860",
+      "metric_name": "ValueDrift(column=residence_since,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "residence_since",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.10881916258728977
+    },
+    {
+      "id": "21eb2c6f28fe55c75d84557238199df0",
+      "metric_name": "ValueDrift(column=property_magnitude,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "property_magnitude",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.35719960457317756
+    },
+    {
+      "id": "1cf7e5c2a8eb2a62a2667e70ee06d259",
+      "metric_name": "ValueDrift(column=age,method=K-S p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "age",
+        "method": "K-S p_value",
+        "threshold": 0.05
+      },
+      "value": 0.5082964140925988
+    },
+    {
+      "id": "207edc87f28501306156b6ae9fff2f31",
+      "metric_name": "ValueDrift(column=other_payment_plans,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "other_payment_plans",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.4828284098271234
+    },
+    {
+      "id": "2f36eadbfe9ec018d49603e96afe75c1",
+      "metric_name": "ValueDrift(column=housing,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "housing",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.0015004184557510314
+    },
+    {
+      "id": "2f901889d7483aa96638b28343f44182",
+      "metric_name": "ValueDrift(column=existing_credits,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "existing_credits",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.1732873428992895
+    },
+    {
+      "id": "a236144a5a8e98d61df1ab17ce15dac9",
+      "metric_name": "ValueDrift(column=job,method=chi-square p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "job",
+        "method": "chi-square p_value",
+        "threshold": 0.05
+      },
+      "value": 0.7100054657214987
+    },
+    {
+      "id": "4a0e3cea8af34d32c1c28ef923773822",
+      "metric_name": "ValueDrift(column=num_dependents,method=Z-test p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "num_dependents",
+        "method": "Z-test p_value",
+        "threshold": 0.05
+      },
+      "value": 0.8207266990903974
+    },
+    {
+      "id": "879e19f174407a2469ad15ad18708fe1",
+      "metric_name": "ValueDrift(column=own_telephone,method=Z-test p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "own_telephone",
+        "method": "Z-test p_value",
+        "threshold": 0.05
+      },
+      "value": 0.867811084278725
+    },
+    {
+      "id": "dff7e2e716293624fc85dc4b9c3e406a",
+      "metric_name": "ValueDrift(column=foreign_worker,method=Z-test p_value,threshold=0.05)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "foreign_worker",
+        "method": "Z-test p_value",
+        "threshold": 0.05
+      },
+      "value": 0.6492108060096149
+    }
+  ],
+  "tests": [
+    {
+      "id": "lt",
+      "name": "Share of Drifted Columns: Less 0.500",
+      "description": "Share of Drifted Columns: Actual value 0.150 < 0.500",
+      "metric_config": {
+        "metric_id": "a6acbd4747a16d6da2d0b522b31f5f9f",
+        "params": {
+          "type": "evidently:metric_v2:DriftedColumnsCount",
+          "columns": [
+            "checking_status",
+            "duration",
+            "credit_history",
+            "purpose",
+            "credit_amount",
+            "savings_status",
+            "employment",
+            "installment_commitment",
+            "personal_status",
+            "other_parties",
+            "residence_since",
+            "property_magnitude",
+            "age",
+            "other_payment_plans",
+            "housing",
+            "existing_credits",
+            "job",
+            "num_dependents",
+            "own_telephone",
+            "foreign_worker"
+          ],
+          "drift_share": 0.5
+        }
+      },
+      "test_config": {
+        "type": "evidently:test_v2:LessThanMetricTest",
+        "is_critical": true,
+        "alias": null,
+        "label_filters": null,
+        "threshold": 0.5
+      },
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:CountBoundTest",
+        "test": {
+          "type": "evidently:test_v2:LessThanMetricTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null,
+          "threshold": 0.5
+        },
+        "metric_fingerprint": "a6acbd4747a16d6da2d0b522b31f5f9f",
+        "is_count": false
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column checking_status",
+      "description": "Drift score is 0.15. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "00541359bbde665af51412f4e464fb59",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "checking_status",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "00541359bbde665af51412f4e464fb59"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column duration",
+      "description": "Drift score is 0.33. The drift detection method is K-S p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "8e5145d9efc533b299700477e3ca65af",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "duration",
+          "method": "K-S p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "8e5145d9efc533b299700477e3ca65af"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column credit_history",
+      "description": "Drift score is 0.01. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "d4643879d004dfc2c2c0eeeb2acc06f4",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "credit_history",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "FAIL",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "d4643879d004dfc2c2c0eeeb2acc06f4"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column purpose",
+      "description": "Drift score is 0.02. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "213f9789e1a830562443959639c44bab",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "purpose",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "FAIL",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "213f9789e1a830562443959639c44bab"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column credit_amount",
+      "description": "Drift score is 0.39. The drift detection method is K-S p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "6d49e6ce073030b3fd1dc516eba01dde",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "credit_amount",
+          "method": "K-S p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "6d49e6ce073030b3fd1dc516eba01dde"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column savings_status",
+      "description": "Drift score is 0.25. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "e7b878f558755f28aa79807468781358",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "savings_status",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "e7b878f558755f28aa79807468781358"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column employment",
+      "description": "Drift score is 0.22. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "7a66f6286c595f05793141ca12b52f91",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "employment",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "7a66f6286c595f05793141ca12b52f91"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column installment_commitment",
+      "description": "Drift score is 0.41. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "819d2406ff5b7e5e0d68e3981ee6c071",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "installment_commitment",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "819d2406ff5b7e5e0d68e3981ee6c071"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column personal_status",
+      "description": "Drift score is 0.40. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "599ff3c80439c37150c93e8ad4da041e",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "personal_status",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "599ff3c80439c37150c93e8ad4da041e"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column other_parties",
+      "description": "Drift score is 0.59. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "20beeb6eaa17b318db673c271b7a3453",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "other_parties",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "20beeb6eaa17b318db673c271b7a3453"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column residence_since",
+      "description": "Drift score is 0.11. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "3e61e19c635ce60a35785d43f6a6f860",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "residence_since",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "3e61e19c635ce60a35785d43f6a6f860"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column property_magnitude",
+      "description": "Drift score is 0.36. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "21eb2c6f28fe55c75d84557238199df0",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "property_magnitude",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "21eb2c6f28fe55c75d84557238199df0"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column age",
+      "description": "Drift score is 0.51. The drift detection method is K-S p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "1cf7e5c2a8eb2a62a2667e70ee06d259",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "age",
+          "method": "K-S p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "1cf7e5c2a8eb2a62a2667e70ee06d259"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column other_payment_plans",
+      "description": "Drift score is 0.48. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "207edc87f28501306156b6ae9fff2f31",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "other_payment_plans",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "207edc87f28501306156b6ae9fff2f31"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column housing",
+      "description": "Drift score is 0.00. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "2f36eadbfe9ec018d49603e96afe75c1",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "housing",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "FAIL",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "2f36eadbfe9ec018d49603e96afe75c1"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column existing_credits",
+      "description": "Drift score is 0.17. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "2f901889d7483aa96638b28343f44182",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "existing_credits",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "2f901889d7483aa96638b28343f44182"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column job",
+      "description": "Drift score is 0.71. The drift detection method is chi-square p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "a236144a5a8e98d61df1ab17ce15dac9",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "job",
+          "method": "chi-square p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "a236144a5a8e98d61df1ab17ce15dac9"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column num_dependents",
+      "description": "Drift score is 0.82. The drift detection method is Z-test p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "4a0e3cea8af34d32c1c28ef923773822",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "num_dependents",
+          "method": "Z-test p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "4a0e3cea8af34d32c1c28ef923773822"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column own_telephone",
+      "description": "Drift score is 0.87. The drift detection method is Z-test p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "879e19f174407a2469ad15ad18708fe1",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "own_telephone",
+          "method": "Z-test p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "879e19f174407a2469ad15ad18708fe1"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Value Drift for column foreign_worker",
+      "description": "Drift score is 0.65. The drift detection method is Z-test p_value. The drift threshold is 0.05.",
+      "metric_config": {
+        "metric_id": "dff7e2e716293624fc85dc4b9c3e406a",
+        "params": {
+          "type": "evidently:metric_v2:ValueDrift",
+          "column": "foreign_worker",
+          "method": "Z-test p_value",
+          "threshold": 0.05
+        }
+      },
+      "test_config": {},
+      "status": "SUCCESS",
+      "bound_test": {
+        "type": "evidently:bound_test:ValueDriftBoundTest",
+        "test": {
+          "type": "evidently:test_v2:ValueDriftTest",
+          "is_critical": true,
+          "alias": null,
+          "label_filters": null
+        },
+        "metric_fingerprint": "dff7e2e716293624fc85dc4b9c3e406a"
+      }
+    }
+  ]
+}

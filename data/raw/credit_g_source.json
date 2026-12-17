@@ -1,0 +1,210 @@
+{
+  "downloaded_at": "2026-12-13T13:20:09+03:00",
+  "sha256": "38b6dbf6fb4b0311a3ffc005730f42623128591fb36473ab3c22d270c0467632",
+  "n_rows": 1000,
+  "n_columns": 21,
+  "columns": [
+    "checking_status",
+    "duration",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker",
+    "class"
+  ],
+  "profile": {
+    "n_rows": 1000,
+    "n_columns": 21,
+    "n_features_excluding_class": 20,
+    "columns": [
+      "checking_status",
+      "duration",
+      "credit_history",
+      "purpose",
+      "credit_amount",
+      "savings_status",
+      "employment",
+      "installment_commitment",
+      "personal_status",
+      "other_parties",
+      "residence_since",
+      "property_magnitude",
+      "age",
+      "other_payment_plans",
+      "housing",
+      "existing_credits",
+      "job",
+      "num_dependents",
+      "own_telephone",
+      "foreign_worker",
+      "class"
+    ],
+    "has_class": true,
+    "has_age": true,
+    "has_personal_status": true,
+    "n_missing_cells": 0,
+    "missing_by_column": {
+      "checking_status": 0,
+      "duration": 0,
+      "credit_history": 0,
+      "purpose": 0,
+      "credit_amount": 0,
+      "savings_status": 0,
+      "employment": 0,
+      "installment_commitment": 0,
+      "personal_status": 0,
+      "other_parties": 0,
+      "residence_since": 0,
+      "property_magnitude": 0,
+      "age": 0,
+      "other_payment_plans": 0,
+      "housing": 0,
+      "existing_credits": 0,
+      "job": 0,
+      "num_dependents": 0,
+      "own_telephone": 0,
+      "foreign_worker": 0,
+      "class": 0
+    },
+    "n_duplicate_extra_rows": 0,
+    "n_rows_in_duplicate_groups": 0,
+    "dtypes": {
+      "checking_status": "object",
+      "duration": "int64",
+      "credit_history": "object",
+      "purpose": "object",
+      "credit_amount": "int64",
+      "savings_status": "object",
+      "employment": "object",
+      "installment_commitment": "int64",
+      "personal_status": "object",
+      "other_parties": "object",
+      "residence_since": "int64",
+      "property_magnitude": "object",
+      "age": "int64",
+      "other_payment_plans": "object",
+      "housing": "object",
+      "existing_credits": "int64",
+      "job": "object",
+      "num_dependents": "int64",
+      "own_telephone": "object",
+      "foreign_worker": "object",
+      "class": "object"
+    },
+    "categorical_levels": {
+      "checking_status": {
+        "no checking": 394,
+        "<0": 274,
+        "0<=X<200": 269,
+        ">=200": 63
+      },
+      "credit_history": {
+        "existing paid": 530,
+        "critical/other existing credit": 293,
+        "delayed previously": 88,
+        "all paid": 49,
+        "no credits/all paid": 40
+      },
+      "purpose": {
+        "radio/tv": 280,
+        "new car": 234,
+        "furniture/equipment": 181,
+        "used car": 103,
+        "business": 97,
+        "education": 50,
+        "repairs": 22,
+        "domestic appliance": 12,
+        "other": 12,
+        "retraining": 9
+      },
+      "savings_status": {
+        "<100": 603,
+        "no known savings": 183,
+        "100<=X<500": 103,
+        "500<=X<1000": 63,
+        ">=1000": 48
+      },
+      "employment": {
+        "1<=X<4": 339,
+        ">=7": 253,
+        "4<=X<7": 174,
+        "<1": 172,
+        "unemployed": 62
+      },
+      "personal_status": {
+        "male single": 548,
+        "female div/dep/mar": 310,
+        "male mar/wid": 92,
+        "male div/sep": 50
+      },
+      "other_parties": {
+        "none": 907,
+        "guarantor": 52,
+        "co applicant": 41
+      },
+      "property_magnitude": {
+        "car": 332,
+        "real estate": 282,
+        "life insurance": 232,
+        "no known property": 154
+      },
+      "other_payment_plans": {
+        "none": 814,
+        "bank": 139,
+        "stores": 47
+      },
+      "housing": {
+        "own": 713,
+        "rent": 179,
+        "for free": 108
+      },
+      "job": {
+        "skilled": 630,
+        "unskilled resident": 200,
+        "high qualif/self emp/mgmt": 148,
+        "unemp/unskilled non res": 22
+      },
+      "own_telephone": {
+        "none": 596,
+        "yes": 404
+      },
+      "foreign_worker": {
+        "yes": 963,
+        "no": 37
+      }
+    },
+    "class_counts": {
+      "good": 700,
+      "bad": 300
+    }
+  },
+  "requested_data_id": 31,
+  "requested_name": "credit-g",
+  "requested_call": "fetch_openml(data_id=31, as_frame=True)",
+  "openml": {
+    "id": "31",
+    "name": "credit-g",
+    "version": "1",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/31/credit-g.arff",
+    "original_data_url": "https://archive.ics.uci.edu/ml/datasets/statlog+(german+credit+data)",
+    "default_target_attribute": "class",
+    "citation": "https://archive.ics.uci.edu/ml/citation_policy.html",
+    "status": "active"
+  },
+  "sklearn_warnings": []
+}

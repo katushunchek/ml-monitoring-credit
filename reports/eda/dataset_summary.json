@@ -1,0 +1,976 @@
+{
+  "source": {
+    "repository": "OpenML",
+    "name": "credit-g",
+    "data_id": 31,
+    "version": "1",
+    "url": "https://www.openml.org/d/31",
+    "licence": "Public",
+    "citation": "https://archive.ics.uci.edu/ml/citation_policy.html",
+    "sha256": "38b6dbf6fb4b0311a3ffc005730f42623128591fb36473ab3c22d270c0467632",
+    "downloaded_at": "2026-12-13T13:20:09+03:00",
+    "sklearn_warnings": []
+  },
+  "environment": {
+    "python": "3.11.9",
+    "analysis_packages": {
+      "pandas": "2.3.3",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2"
+    },
+    "installed_not_used_in_this_stage": {
+      "catboost": "1.2.10",
+      "evidently": "0.7.23",
+      "fairlearn": "0.15.0",
+      "prometheus-client": "0.26.0",
+      "plotly": "5.24.1"
+    },
+    "matplotlib_font": "DejaVu Sans"
+  },
+  "raw": {
+    "n_rows": 1000,
+    "n_columns": 21,
+    "n_features_excluding_class": 20,
+    "columns": [
+      "checking_status",
+      "duration",
+      "credit_history",
+      "purpose",
+      "credit_amount",
+      "savings_status",
+      "employment",
+      "installment_commitment",
+      "personal_status",
+      "other_parties",
+      "residence_since",
+      "property_magnitude",
+      "age",
+      "other_payment_plans",
+      "housing",
+      "existing_credits",
+      "job",
+      "num_dependents",
+      "own_telephone",
+      "foreign_worker",
+      "class"
+    ],
+    "has_class": true,
+    "has_age": true,
+    "has_personal_status": true,
+    "n_missing_cells": 0,
+    "missing_by_column": {
+      "checking_status": 0,
+      "duration": 0,
+      "credit_history": 0,
+      "purpose": 0,
+      "credit_amount": 0,
+      "savings_status": 0,
+      "employment": 0,
+      "installment_commitment": 0,
+      "personal_status": 0,
+      "other_parties": 0,
+      "residence_since": 0,
+      "property_magnitude": 0,
+      "age": 0,
+      "other_payment_plans": 0,
+      "housing": 0,
+      "existing_credits": 0,
+      "job": 0,
+      "num_dependents": 0,
+      "own_telephone": 0,
+      "foreign_worker": 0,
+      "class": 0
+    },
+    "n_duplicate_extra_rows": 0,
+    "n_rows_in_duplicate_groups": 0,
+    "dtypes": {
+      "checking_status": "object",
+      "duration": "int64",
+      "credit_history": "object",
+      "purpose": "object",
+      "credit_amount": "int64",
+      "savings_status": "object",
+      "employment": "object",
+      "installment_commitment": "int64",
+      "personal_status": "object",
+      "other_parties": "object",
+      "residence_since": "int64",
+      "property_magnitude": "object",
+      "age": "int64",
+      "other_payment_plans": "object",
+      "housing": "object",
+      "existing_credits": "int64",
+      "job": "object",
+      "num_dependents": "int64",
+      "own_telephone": "object",
+      "foreign_worker": "object",
+      "class": "object"
+    },
+    "categorical_levels": {
+      "checking_status": {
+        "no checking": 394,
+        "<0": 274,
+        "0<=X<200": 269,
+        ">=200": 63
+      },
+      "credit_history": {
+        "existing paid": 530,
+        "critical/other existing credit": 293,
+        "delayed previously": 88,
+        "all paid": 49,
+        "no credits/all paid": 40
+      },
+      "purpose": {
+        "radio/tv": 280,
+        "new car": 234,
+        "furniture/equipment": 181,
+        "used car": 103,
+        "business": 97,
+        "education": 50,
+        "repairs": 22,
+        "domestic appliance": 12,
+        "other": 12,
+        "retraining": 9
+      },
+      "savings_status": {
+        "<100": 603,
+        "no known savings": 183,
+        "100<=X<500": 103,
+        "500<=X<1000": 63,
+        ">=1000": 48
+      },
+      "employment": {
+        "1<=X<4": 339,
+        ">=7": 253,
+        "4<=X<7": 174,
+        "<1": 172,
+        "unemployed": 62
+      },
+      "personal_status": {
+        "male single": 548,
+        "female div/dep/mar": 310,
+        "male mar/wid": 92,
+        "male div/sep": 50
+      },
+      "other_parties": {
+        "none": 907,
+        "guarantor": 52,
+        "co applicant": 41
+      },
+      "property_magnitude": {
+        "car": 332,
+        "real estate": 282,
+        "life insurance": 232,
+        "no known property": 154
+      },
+      "other_payment_plans": {
+        "none": 814,
+        "bank": 139,
+        "stores": 47
+      },
+      "housing": {
+        "own": 713,
+        "rent": 179,
+        "for free": 108
+      },
+      "job": {
+        "skilled": 630,
+        "unskilled resident": 200,
+        "high qualif/self emp/mgmt": 148,
+        "unemp/unskilled non res": 22
+      },
+      "own_telephone": {
+        "none": 596,
+        "yes": 404
+      },
+      "foreign_worker": {
+        "yes": 963,
+        "no": 37
+      }
+    },
+    "class_counts": {
+      "good": 700,
+      "bad": 300
+    }
+  },
+  "target_definition": {
+    "mapping": {
+      "good": 0,
+      "bad": 1
+    },
+    "positive_class_label": "bad",
+    "positive_class": 1,
+    "rationale": "bad denotes higher credit risk and is the positive class for future F1"
+  },
+  "sex_definition": {
+    "source_column": "personal_status",
+    "mapping": {
+      "male div/sep": "male",
+      "male single": "male",
+      "male mar/wid": "male",
+      "female div/dep/mar": "female",
+      "female single": "female"
+    },
+    "observed_personal_status": {
+      "male single": 548,
+      "female div/dep/mar": 310,
+      "male mar/wid": 92,
+      "male div/sep": 50
+    },
+    "mapping_keys_not_observed": [
+      "female single"
+    ],
+    "unknown_personal_status": []
+  },
+  "feature_roles": {
+    "numeric": [
+      "duration",
+      "credit_amount",
+      "installment_commitment",
+      "residence_since",
+      "age",
+      "existing_credits",
+      "num_dependents"
+    ],
+    "categorical": [
+      "checking_status",
+      "credit_history",
+      "purpose",
+      "savings_status",
+      "employment",
+      "personal_status",
+      "other_parties",
+      "property_magnitude",
+      "other_payment_plans",
+      "housing",
+      "job",
+      "own_telephone",
+      "foreign_worker"
+    ],
+    "target": "class",
+    "derived": [
+      "sex"
+    ],
+    "trace": [
+      "class_label"
+    ]
+  },
+  "target_distribution": [
+    {
+      "class": 0,
+      "class_label": "good",
+      "count": 700,
+      "share": 0.7,
+      "is_positive_class": false
+    },
+    {
+      "class": 1,
+      "class_label": "bad",
+      "count": 300,
+      "share": 0.3,
+      "is_positive_class": true
+    }
+  ],
+  "sex_distribution": [
+    {
+      "sex": "female",
+      "count": 310,
+      "share": 0.31
+    },
+    {
+      "sex": "male",
+      "count": 690,
+      "share": 0.69
+    }
+  ],
+  "target_by_sex": [
+    {
+      "sex": "female",
+      "count": 310,
+      "share_of_dataset": 0.31,
+      "n_good": 201,
+      "n_bad": 109,
+      "good_rate": 0.648387,
+      "bad_rate": 0.351613
+    },
+    {
+      "sex": "male",
+      "count": 690,
+      "share_of_dataset": 0.69,
+      "n_good": 499,
+      "n_bad": 191,
+      "good_rate": 0.723188,
+      "bad_rate": 0.276812
+    }
+  ],
+  "numerical_statistics": [
+    {
+      "feature": "duration",
+      "count": 1000,
+      "mean": 20.903,
+      "std": 12.058814,
+      "min": 4.0,
+      "q25": 12.0,
+      "median": 18.0,
+      "q75": 24.0,
+      "max": 72.0,
+      "skewness": 1.094184,
+      "n_unique": 33,
+      "pearson_with_class": 0.214927
+    },
+    {
+      "feature": "credit_amount",
+      "count": 1000,
+      "mean": 3271.258,
+      "std": 2822.736876,
+      "min": 250.0,
+      "q25": 1365.5,
+      "median": 2319.5,
+      "q75": 3972.25,
+      "max": 18424.0,
+      "skewness": 1.949628,
+      "n_unique": 921,
+      "pearson_with_class": 0.154739
+    },
+    {
+      "feature": "installment_commitment",
+      "count": 1000,
+      "mean": 2.973,
+      "std": 1.118715,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 4.0,
+      "skewness": -0.531348,
+      "n_unique": 4,
+      "pearson_with_class": 0.072404
+    },
+    {
+      "feature": "residence_since",
+      "count": 1000,
+      "mean": 2.845,
+      "std": 1.103718,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 4.0,
+      "skewness": -0.27257,
+      "n_unique": 4,
+      "pearson_with_class": 0.002967
+    },
+    {
+      "feature": "age",
+      "count": 1000,
+      "mean": 35.546,
+      "std": 11.375469,
+      "min": 19.0,
+      "q25": 27.0,
+      "median": 33.0,
+      "q75": 42.0,
+      "max": 75.0,
+      "skewness": 1.020739,
+      "n_unique": 53,
+      "pearson_with_class": -0.091127
+    },
+    {
+      "feature": "existing_credits",
+      "count": 1000,
+      "mean": 1.407,
+      "std": 0.577654,
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 2.0,
+      "max": 4.0,
+      "skewness": 1.272576,
+      "n_unique": 4,
+      "pearson_with_class": -0.045732
+    },
+    {
+      "feature": "num_dependents",
+      "count": 1000,
+      "mean": 1.155,
+      "std": 0.362086,
+      "min": 1.0,
+      "q25": 1.0,
+      "median": 1.0,
+      "q75": 1.0,
+      "max": 2.0,
+      "skewness": 1.909445,
+      "n_unique": 2,
+      "pearson_with_class": -0.003015
+    }
+  ],
+  "numerical_correlation": {
+    "duration": {
+      "duration": 1.0,
+      "credit_amount": 0.624984,
+      "installment_commitment": 0.074749,
+      "residence_since": 0.034067,
+      "age": -0.036136,
+      "existing_credits": -0.011284,
+      "num_dependents": -0.023834
+    },
+    "credit_amount": {
+      "duration": 0.624984,
+      "credit_amount": 1.0,
+      "installment_commitment": -0.271316,
+      "residence_since": 0.028926,
+      "age": 0.032716,
+      "existing_credits": 0.020795,
+      "num_dependents": 0.017142
+    },
+    "installment_commitment": {
+      "duration": 0.074749,
+      "credit_amount": -0.271316,
+      "installment_commitment": 1.0,
+      "residence_since": 0.049302,
+      "age": 0.058266,
+      "existing_credits": 0.021669,
+      "num_dependents": -0.071207
+    },
+    "residence_since": {
+      "duration": 0.034067,
+      "credit_amount": 0.028926,
+      "installment_commitment": 0.049302,
+      "residence_since": 1.0,
+      "age": 0.266419,
+      "existing_credits": 0.089625,
+      "num_dependents": 0.042643
+    },
+    "age": {
+      "duration": -0.036136,
+      "credit_amount": 0.032716,
+      "installment_commitment": 0.058266,
+      "residence_since": 0.266419,
+      "age": 1.0,
+      "existing_credits": 0.149254,
+      "num_dependents": 0.118201
+    },
+    "existing_credits": {
+      "duration": -0.011284,
+      "credit_amount": 0.020795,
+      "installment_commitment": 0.021669,
+      "residence_since": 0.089625,
+      "age": 0.149254,
+      "existing_credits": 1.0,
+      "num_dependents": 0.109667
+    },
+    "num_dependents": {
+      "duration": -0.023834,
+      "credit_amount": 0.017142,
+      "installment_commitment": -0.071207,
+      "residence_since": 0.042643,
+      "age": 0.118201,
+      "existing_credits": 0.109667,
+      "num_dependents": 1.0
+    }
+  },
+  "strongest_numeric_correlations": [
+    {
+      "feature_a": "duration",
+      "feature_b": "credit_amount",
+      "pearson": 0.624984
+    },
+    {
+      "feature_a": "credit_amount",
+      "feature_b": "installment_commitment",
+      "pearson": -0.271316
+    },
+    {
+      "feature_a": "residence_since",
+      "feature_b": "age",
+      "pearson": 0.266419
+    },
+    {
+      "feature_a": "age",
+      "feature_b": "existing_credits",
+      "pearson": 0.149254
+    },
+    {
+      "feature_a": "age",
+      "feature_b": "num_dependents",
+      "pearson": 0.118201
+    },
+    {
+      "feature_a": "existing_credits",
+      "feature_b": "num_dependents",
+      "pearson": 0.109667
+    },
+    {
+      "feature_a": "residence_since",
+      "feature_b": "existing_credits",
+      "pearson": 0.089625
+    },
+    {
+      "feature_a": "duration",
+      "feature_b": "installment_commitment",
+      "pearson": 0.074749
+    },
+    {
+      "feature_a": "installment_commitment",
+      "feature_b": "num_dependents",
+      "pearson": -0.071207
+    },
+    {
+      "feature_a": "installment_commitment",
+      "feature_b": "age",
+      "pearson": 0.058266
+    }
+  ],
+  "distribution_by_target": {
+    "age": {
+      "good": {
+        "count": 700,
+        "mean": 36.224286,
+        "std": 11.381145,
+        "min": 19.0,
+        "q25": 27.0,
+        "median": 34.0,
+        "q75": 42.25,
+        "max": 75.0,
+        "skewness": 0.981607,
+        "n_unique": 53
+      },
+      "bad": {
+        "count": 300,
+        "mean": 33.963333,
+        "std": 11.222379,
+        "min": 19.0,
+        "q25": 25.0,
+        "median": 31.0,
+        "q75": 40.0,
+        "max": 74.0,
+        "skewness": 1.155186,
+        "n_unique": 47
+      }
+    },
+    "credit_amount": {
+      "good": {
+        "count": 700,
+        "mean": 2985.457143,
+        "std": 2401.472278,
+        "min": 250.0,
+        "q25": 1375.5,
+        "median": 2244.0,
+        "q75": 3634.75,
+        "max": 15857.0,
+        "skewness": 1.950366,
+        "n_unique": 655
+      },
+      "bad": {
+        "count": 300,
+        "mean": 3938.126667,
+        "std": 3535.818955,
+        "min": 433.0,
+        "q25": 1352.5,
+        "median": 2574.5,
+        "q75": 5141.5,
+        "max": 18424.0,
+        "skewness": 1.583958,
+        "n_unique": 294
+      }
+    },
+    "duration": {
+      "good": {
+        "count": 700,
+        "mean": 19.207143,
+        "std": 11.079564,
+        "min": 4.0,
+        "q25": 12.0,
+        "median": 18.0,
+        "q75": 24.0,
+        "max": 60.0,
+        "skewness": 1.188281,
+        "n_unique": 31
+      },
+      "bad": {
+        "count": 300,
+        "mean": 24.86,
+        "std": 13.282639,
+        "min": 6.0,
+        "q25": 12.0,
+        "median": 24.0,
+        "q75": 36.0,
+        "max": 72.0,
+        "skewness": 0.835634,
+        "n_unique": 25
+      }
+    }
+  },
+  "missing_values": [
+    {
+      "column": "checking_status",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "duration",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "credit_history",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "purpose",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "credit_amount",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "savings_status",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "employment",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "installment_commitment",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "personal_status",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "other_parties",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "residence_since",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "property_magnitude",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "age",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "other_payment_plans",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "housing",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "existing_credits",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "job",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "num_dependents",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "int64"
+    },
+    {
+      "column": "own_telephone",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "foreign_worker",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    },
+    {
+      "column": "class",
+      "n_missing": 0,
+      "missing_share": 0.0,
+      "dtype": "object"
+    }
+  ],
+  "feature_description": [
+    {
+      "feature": "checking_status",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Состояние расчётного счёта. Категории кодируют отрицательный баланс, небольшой положительный остаток, остаток от 200 денежных единиц и выше либо отсутствие расчётного счёта.",
+      "observed_levels": "no checking: 394; <0: 274; 0<=X<200: 269; >=200: 63"
+    },
+    {
+      "feature": "duration",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 33,
+      "description": "Запрошенный срок кредита в месяцах.",
+      "observed_levels": ""
+    },
+    {
+      "feature": "credit_history",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 5,
+      "description": "Кредитная история: отсутствие кредитов или полностью погашенные кредиты, погашенные кредиты в этом банке, действующие кредиты без просрочки, прошлые задержки и критические счета либо кредиты в других организациях.",
+      "observed_levels": "existing paid: 530; critical/other existing credit: 293; delayed previously: 88; all paid: 49; no credits/all paid: 40"
+    },
+    {
+      "feature": "purpose",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 10,
+      "description": "Заявленная цель кредита.",
+      "observed_levels": "radio/tv: 280; new car: 234; furniture/equipment: 181; used car: 103; business: 97; education: 50; repairs: 22; domestic appliance: 12; other: 12; retraining: 9"
+    },
+    {
+      "feature": "credit_amount",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 921,
+      "description": "Сумма кредита. В документации исходного исследования единица измерения — немецкая марка; в самом столбце код валюты не хранится.",
+      "observed_levels": ""
+    },
+    {
+      "feature": "savings_status",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 5,
+      "description": "Сбережения или ценные бумаги либо отсутствие сведений о них.",
+      "observed_levels": "<100: 603; no known savings: 183; 100<=X<500: 103; 500<=X<1000: 63; >=1000: 48"
+    },
+    {
+      "feature": "employment",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 5,
+      "description": "Продолжительность текущей занятости, включая категорию безработных.",
+      "observed_levels": "1<=X<4: 339; >=7: 253; 4<=X<7: 174; <1: 172; unemployed: 62"
+    },
+    {
+      "feature": "installment_commitment",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Размер платежа относительно располагаемого дохода. В исходной кодировке это компактная целочисленная шкала.",
+      "observed_levels": "4: 476; 2: 231; 3: 157; 1: 136"
+    },
+    {
+      "feature": "personal_status",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Совмещённая кодировка пола и семейного положения. Столбец сохраняется без изменений. Признак sex извлекается из него отдельным явным словарём.",
+      "observed_levels": "male single: 548; female div/dep/mar: 310; male mar/wid: 92; male div/sep: 50"
+    },
+    {
+      "feature": "other_parties",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 3,
+      "description": "Другой участник договора: нет, созаёмщик или поручитель.",
+      "observed_levels": "none: 907; guarantor: 52; co applicant: 41"
+    },
+    {
+      "feature": "residence_since",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Как давно клиент живёт по текущему адресу. Компактный порядковый код.",
+      "observed_levels": "4: 413; 2: 308; 3: 149; 1: 130"
+    },
+    {
+      "feature": "property_magnitude",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Наиболее существенное известное имущество: недвижимость, страхование жизни, автомобиль или отсутствие сведений об имуществе.",
+      "observed_levels": "car: 332; real estate: 282; life insurance: 232; no known property: 154"
+    },
+    {
+      "feature": "age",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 53,
+      "description": "Возраст клиента в полных годах.",
+      "observed_levels": ""
+    },
+    {
+      "feature": "other_payment_plans",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 3,
+      "description": "Другие рассрочки: банк, магазин или их отсутствие.",
+      "observed_levels": "none: 814; bank: 139; stores: 47"
+    },
+    {
+      "feature": "housing",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 3,
+      "description": "Жильё: собственность, аренда или бесплатное проживание.",
+      "observed_levels": "own: 713; rent: 179; for free: 108"
+    },
+    {
+      "feature": "existing_credits",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Число действующих кредитов клиента в этом банке.",
+      "observed_levels": "1: 633; 2: 333; 3: 28; 4: 6"
+    },
+    {
+      "feature": "job",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 4,
+      "description": "Квалификация и тип занятости: от отсутствия работы и неквалифицированного труда до квалифицированной работы и управления.",
+      "observed_levels": "skilled: 630; unskilled resident: 200; high qualif/self emp/mgmt: 148; unemp/unskilled non res: 22"
+    },
+    {
+      "feature": "num_dependents",
+      "role": "numeric_feature",
+      "storage_type": "int64",
+      "n_missing": 0,
+      "n_unique": 2,
+      "description": "Число лиц, которых клиент содержит.",
+      "observed_levels": "1: 845; 2: 155"
+    },
+    {
+      "feature": "own_telephone",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 2,
+      "description": "Зарегистрирован ли телефон на имя клиента. Признак относится к практике сбора данных начала 1990-х годов.",
+      "observed_levels": "none: 596; yes: 404"
+    },
+    {
+      "feature": "foreign_worker",
+      "role": "categorical_feature",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 2,
+      "description": "Отметка, является ли клиент иностранным работником.",
+      "observed_levels": "yes: 963; no: 37"
+    },
+    {
+      "feature": "class",
+      "role": "target",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 2,
+      "description": "Целевая переменная кредитного риска. В исходном файле метки good и bad. После подготовки good = 0 и bad = 1. Положительный класс для будущего F1 — bad.",
+      "observed_levels": "good: 700; bad: 300"
+    },
+    {
+      "feature": "class_label",
+      "role": "trace_label",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 2,
+      "description": "Исходная текстовая метка класса. Сохранена рядом с числовым кодом, чтобы преобразование цели можно было проверить построчно.",
+      "observed_levels": "good: 700; bad: 300"
+    },
+    {
+      "feature": "sex",
+      "role": "derived_for_fairness_audit",
+      "storage_type": "object",
+      "n_missing": 0,
+      "n_unique": 2,
+      "description": "Пол, извлечённый из personal_status для будущего fairness-аудита. Не заменяет исходный столбец. Неизвестная категория останавливает подготовку.",
+      "observed_levels": "male: 690; female: 310"
+    }
+  ],
+  "expected_feature_columns": [
+    "checking_status",
+    "duration",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "plot_bin_widths": {
+    "age_years": 5,
+    "duration_months": 6,
+    "credit_amount": 1000
+  },
+  "preparation_choices": [
+    "Rows were not dropped.",
+    "Features were not one-hot encoded, scaled, rebalanced, or removed.",
+    "personal_status is retained; sex is an additional audit column.",
+    "class_label keeps the original good/bad text next to the numeric class."
+  ]
+}

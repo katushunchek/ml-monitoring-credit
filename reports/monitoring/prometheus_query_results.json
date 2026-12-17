@@ -1,0 +1,329 @@
+{
+  "threshold_query": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "instance": "host.docker.internal:8000",
+            "job": "ml-monitoring",
+            "model": "catboost_full"
+          },
+          "value": [
+            1797168302.541,
+            "0.45"
+          ]
+        }
+      ]
+    }
+  },
+  "scenario_f1": [
+    {
+      "scenario": "reference",
+      "observed_at": "2026-12-13T16:25:02.551+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168302.548,
+                "0.5"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "stress_test",
+      "observed_at": "2026-12-13T16:25:25.091+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168325.113,
+                "0.16091954"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "age_drift",
+      "observed_at": "2026-12-13T16:25:59.814+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168359.81,
+                "0.495049504950495"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "target_drift",
+      "observed_at": "2026-12-13T16:26:24.188+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168384.192,
+                "0.5934065934065934"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "control",
+      "observed_at": "2026-12-13T16:26:24.203+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168388.755,
+                "0.5192307692307693"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "control_matched",
+      "observed_at": "2026-12-13T16:26:28.764+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168394.941,
+                "0.5"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "combined_drift",
+      "observed_at": "2026-12-13T16:26:34.948+03:00",
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "vector",
+          "result": [
+            {
+              "metric": {
+                "__name__": "ml_model_f1",
+                "instance": "host.docker.internal:8000",
+                "job": "ml-monitoring",
+                "model": "catboost_full"
+              },
+              "value": [
+                1797168399.107,
+                "0.5617977528089888"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "range_ml_model_f1": {
+    "status": "success",
+    "data": {
+      "resultType": "matrix",
+      "result": [
+        {
+          "metric": {
+            "__name__": "ml_model_f1",
+            "instance": "host.docker.internal:8000",
+            "job": "ml-monitoring",
+            "model": "catboost_full"
+          },
+          "values": [
+            [
+              1797168302.501,
+              "0.5"
+            ],
+            [
+              1797168307.501,
+              "0.16091954"
+            ],
+            [
+              1797168312.501,
+              "0.16091954"
+            ],
+            [
+              1797168317.501,
+              "0.16091954"
+            ],
+            [
+              1797168322.501,
+              "0.16091954"
+            ],
+            [
+              1797168327.501,
+              "0.16091954"
+            ],
+            [
+              1797168332.501,
+              "0.5"
+            ],
+            [
+              1797168337.501,
+              "0.5"
+            ],
+            [
+              1797168342.501,
+              "0.495049504950495"
+            ],
+            [
+              1797168347.501,
+              "0.495049504950495"
+            ],
+            [
+              1797168352.501,
+              "0.495049504950495"
+            ],
+            [
+              1797168357.501,
+              "0.495049504950495"
+            ],
+            [
+              1797168362.501,
+              "0.495049504950495"
+            ],
+            [
+              1797168367.501,
+              "0.5934065934065934"
+            ],
+            [
+              1797168372.501,
+              "0.5934065934065934"
+            ],
+            [
+              1797168377.501,
+              "0.5934065934065934"
+            ],
+            [
+              1797168382.501,
+              "0.5934065934065934"
+            ],
+            [
+              1797168387.501,
+              "0.5934065934065934"
+            ],
+            [
+              1797168392.501,
+              "0.5192307692307693"
+            ],
+            [
+              1797168397.501,
+              "0.5"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "age_drift_on_reference": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "ml_age_drift",
+            "instance": "host.docker.internal:8000",
+            "job": "ml-monitoring",
+            "model": "catboost_full"
+          },
+          "value": [
+            1797168679.097,
+            "NaN"
+          ]
+        }
+      ]
+    }
+  },
+  "age_drift_before_reference_scrape": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "ml_age_drift",
+            "instance": "host.docker.internal:8000",
+            "job": "ml-monitoring",
+            "model": "catboost_full"
+          },
+          "value": [
+            1797168399.169,
+            "1"
+          ]
+        }
+      ]
+    }
+  }
+}

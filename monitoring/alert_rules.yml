@@ -1,0 +1,42 @@
+groups:
+  - name: ml_monitoring
+    rules:
+      - alert: ModelF1Degradation
+        expr: ml_model_f1{model="catboost_full"} < ml_model_reference_f1{model="catboost_full"} * 0.9
+        for: 15s
+        labels:
+          severity: warning
+          model: catboost_full
+        annotations:
+          summary: "F1 CatBoost Full ниже 90% эталона"
+          description: "Текущий F1 равен {{ $value }}. Порог — эталонный F1, умноженный на 0.9; при эталоне 0.5 это 0.45. Снижение на 10% — демонстрационная инженерная настройка, а не статистически обоснованный банковский норматив."
+          cause: "Условие ml_model_f1 < ml_model_reference_f1 * 0.9 выполняется непрерывно 15 секунд. Отсутствующий F1 в это сравнение не входит и не заменяется нулём."
+
+      - alert: AgeDriftDetected
+        expr: ml_age_drift{model="catboost_full"} == 1
+        for: 15s
+        labels:
+          severity: info
+          model: catboost_full
+        annotations:
+          summary: "Evidently обнаружил дрифт возраста"
+          description: "ml_age_drift равен {{ $value }}. Флаг взят из сохранённого отчёта Evidently и равен 1 только если тест age завершился обнаружением дрифта."
+
+      - alert: TargetDriftDetected
+        expr: ml_target_drift{model="catboost_full"} == 1
+        for: 15s
+        labels:
+          severity: info
+          model: catboost_full
+        annotations:
+          summary: "Обнаружен дрифт целевой переменной"
+          description: "ml_target_drift равен {{ $value }}. Флаг взят из сохранённого отчёта Evidently. Для Reference и стресс-теста величина не публикуется как 0."
+
+      - alert: ExporterUnavailable
+        expr: up{job="ml-monitoring"} == 0
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Экспортёр метрик недоступен"
+          description: "Prometheus не получает /metrics задания ml-monitoring. Это отсутствие сбора, а не значение F1, равное нулю."

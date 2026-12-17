@@ -1,0 +1,6 @@
+﻿scenario,comparison,n,n_drifted_features,share_drifted_features,dataset_drift,age_drift,target_drift,prediction_drift,prediction_class_drift,f1,accuracy,roc_auc,log_loss
+control,reference_vs_control,200,6,0.3,False,False,False,False,False,0.5192307692307693,0.75,0.7672619047619047,0.5151001593197753
+age_drift,reference_vs_age_drift,200,7,0.35,False,True,False,False,False,0.495049504950495,0.745,0.7672619047619047,0.515596433362349
+control_matched,reference_vs_control_matched,100,3,0.15,False,False,False,False,False,0.5,0.76,0.7761904761904762,0.5032969593358742
+target_drift,reference_vs_target_drift,100,3,0.15,False,False,True,True,True,0.5934065934065934,0.63,0.7716666666666667,0.7289446357729789
+combined_drift,reference_vs_combined_drift,100,4,0.2,False,True,True,True,True,0.5617977528089888,0.61,0.7720833333333333,0.7430586080224484
